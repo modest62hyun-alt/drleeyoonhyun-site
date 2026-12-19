@@ -103,19 +103,69 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;font-size:13.5px;col
   .toc a{grid-template-columns:1fr;gap:4px}
 }
 
+.chan-title{font-size:15px;font-weight:600;margin:28px 0 8px}
+.channels{list-style:none;margin:0;padding:0;font-size:15px}
+.channels li{border-bottom:1px solid var(--rule)}
+.channels a{display:block;padding:9px 0;text-decoration:none;color:var(--scrub)}
+.channels a:hover{text-decoration:underline}
 </style>
+<!-- PERSON:START -->
 <script type="application/ld+json">
 {
-  "@context":"https://schema.org",
-  "@graph":[
-    {"@type":"WebSite","@id":"https://drleeyoonhyun.com/#site","url":"https://drleeyoonhyun.com/","name":"이윤현의 의학 칼럼","inLanguage":"ko","publisher":{"@id":"https://drleeyoonhyun.com/#person"}},
-    {"@type":["Person","Physician"],"@id":"https://drleeyoonhyun.com/#person","name":"이윤현","alternateName":"LEE YOONHYUN","url":"https://drleeyoonhyun.com/","jobTitle":"진료총괄원장","medicalSpecialty":"Surgery",
-     "worksFor":{"@type":"MedicalClinic","name":"에르네의원(HERNE Clinic)"},
-     "alumniOf":[{"@type":"CollegeOrUniversity","name":"서울대학교 의과대학"},{"@type":"Hospital","name":"분당서울대학교병원"}],
-     "hasOccupation":{"@type":"Occupation","name":"외과 전문의"}}
-  ]
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://drleeyoonhyun.com/#site",
+   "url": "https://drleeyoonhyun.com/",
+   "name": "이윤현의 의학 칼럼",
+   "inLanguage": "ko",
+   "publisher": {
+    "@id": "https://drleeyoonhyun.com/#person"
+   }
+  },
+  {
+   "@type": [
+    "Person",
+    "Physician"
+   ],
+   "@id": "https://drleeyoonhyun.com/#person",
+   "name": "이윤현",
+   "alternateName": "LEE YOONHYUN",
+   "url": "https://drleeyoonhyun.com/",
+   "jobTitle": "진료총괄원장",
+   "medicalSpecialty": "Surgery",
+   "description": "이윤현 진료총괄원장 | 외과 전문의 / 현) 에르네의원(HERNE Clinic) 진료총괄원장 / 전) 벨리셀의원(Vellicell) 원장 / 전) 비엘에스의원(BLS) 본점 원장 / 전) 청와대 의무실장(대통령 수행주치의) / 전) 분당서울대학교병원 외래진료교수 / 학력·수련: 서울대학교 의과대학 졸업, 분당서울대학교병원 외과 전공의 수료",
+   "worksFor": {
+    "@type": "MedicalClinic",
+    "name": "에르네의원(HERNE Clinic)"
+   },
+   "alumniOf": [
+    {
+     "@type": "CollegeOrUniversity",
+     "name": "서울대학교 의과대학"
+    },
+    {
+     "@type": "Hospital",
+     "name": "분당서울대학교병원"
+    }
+   ],
+   "hasOccupation": {
+    "@type": "Occupation",
+    "name": "외과 전문의"
+   },
+   "sameAs": [
+    "https://blog.naver.com/makexperience",
+    "https://www.youtube.com/@drlee_skinblueprint",
+    "https://www.threads.com/@h.c._cm",
+    "https://www.threads.com/@h.c._cm.jp",
+    "https://www.threads.com/@h.c._cm.tw"
+   ]
+  }
+ ]
 }
 </script>
+<!-- PERSON:END -->
 </head>
 <body>
 <div class="wrap">
@@ -142,6 +192,7 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;font-size:13.5px;col
 
     <aside id="author" aria-labelledby="author-title">
       <div class="author">
+<!-- CAREER:START -->
         <h2 class="who" id="author-title">이윤현 진료총괄원장 | 외과 전문의</h2>
         <ul class="timeline">
           <li class="now">현) 에르네의원(HERNE Clinic) 진료총괄원장</li>
@@ -151,6 +202,17 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;font-size:13.5px;col
           <li>전) 분당서울대학교병원 외래진료교수</li>
         </ul>
         <p class="edu">학력·수련: 서울대학교 의과대학 졸업, 분당서울대학교병원 외과 전공의 수료</p>
+<!-- CAREER:END -->
+<!-- CHANNELS:START -->
+        <h3 class="chan-title">다른 채널</h3>
+        <ul class="channels">
+          <li><a href="https://blog.naver.com/makexperience" rel="me noopener" target="_blank">네이버 블로그</a></li>
+          <li><a href="https://www.youtube.com/@drlee_skinblueprint" rel="me noopener" target="_blank">유튜브 · 닥터리의 피부 청사진</a></li>
+          <li><a href="https://www.threads.com/@h.c._cm" rel="me noopener" target="_blank">스레드 한국</a></li>
+          <li><a href="https://www.threads.com/@h.c._cm.jp" rel="me noopener" target="_blank">スレッズ 日本</a></li>
+          <li><a href="https://www.threads.com/@h.c._cm.tw" rel="me noopener" target="_blank">Threads 台灣</a></li>
+        </ul>
+<!-- CHANNELS:END -->
       </div>
     </aside>
   </div>
