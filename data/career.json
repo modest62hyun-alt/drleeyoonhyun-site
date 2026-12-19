@@ -1,9 +1,9 @@
 {
-  "_설명": "이윤현 경력 마스터표(2026-12-13) 그대로. 경력이 바뀌면 이 파일만 고치고 python3 tools/build.py 실행.",
+  "_설명": "경력 마스터표(이윤현_경력_마스터표_20261218.md, 최종 수정 2026-12-18)에서 tools/sync_master.py로 만든 파일. 직접 고치지 말고 마켓팅 스튜디오 '원장 프로필'에서 마스터표를 고친다.",
   "name": "이윤현",
   "name_en": "LEE YOONHYUN",
   "ko": {
-    "headline": "이윤현 진료총괄원장 | 외과 전문의",
+    "headline": "의사 이윤현 진료총괄원장 | 외과 전문의",
     "full": [
       "현) 에르네의원(HERNE Clinic) 진료총괄원장",
       "전) 벨리셀의원(Vellicell) 원장",
@@ -13,7 +13,7 @@
     ],
     "education": "학력·수련: 서울대학교 의과대학 졸업, 분당서울대학교병원 외과 전공의 수료",
     "short": [
-      "글 · 이윤현 진료총괄원장",
+      "글 · 의사 이윤현 진료총괄원장",
       "외과 전문의",
       "서울대학교 의과대학 졸업",
       "전) 청와대 의무실장(대통령 수행주치의)",
@@ -21,10 +21,163 @@
     ]
   },
   "channels": [
-    {"label": "네이버 블로그", "url": "https://blog.naver.com/makexperience"},
-    {"label": "유튜브 · 닥터리의 피부 청사진", "url": "https://www.youtube.com/@drlee_skinblueprint"},
-    {"label": "스레드 한국", "url": "https://www.threads.com/@h.c._cm"},
-    {"label": "スレッズ 日本", "url": "https://www.threads.com/@h.c._cm.jp"},
-    {"label": "Threads 台灣", "url": "https://www.threads.com/@h.c._cm.tw"}
-  ]
+    {
+      "label": "네이버 블로그",
+      "url": "https://blog.naver.com/makexperience"
+    },
+    {
+      "label": "유튜브 · 닥터리의 피부 청사진",
+      "url": "https://www.youtube.com/@drlee_skinblueprint"
+    },
+    {
+      "label": "스레드 한국",
+      "url": "https://www.threads.com/@h.c._cm"
+    },
+    {
+      "label": "スレッズ 日本",
+      "url": "https://www.threads.com/@h.c._cm.jp"
+    },
+    {
+      "label": "Threads 台灣",
+      "url": "https://www.threads.com/@h.c._cm.tw"
+    }
+  ],
+  "source": {
+    "file": "이윤현_경력_마스터표_20261218.md",
+    "updated": "2026-12-18"
+  },
+  "langs": {
+    "ko": {
+      "headline": "의사 이윤현 진료총괄원장 | 외과 전문의",
+      "full": [
+        "현) 에르네의원(HERNE Clinic) 진료총괄원장",
+        "전) 벨리셀의원(Vellicell) 원장",
+        "전) 비엘에스의원(BLS) 본점 원장",
+        "전) 청와대 의무실장(대통령 수행주치의)",
+        "전) 분당서울대학교병원 외래진료교수"
+      ],
+      "education_title": "학력·수련",
+      "education_list": [
+        "서울대학교 의과대학 졸업",
+        "분당서울대학교병원 외과 전공의 수료"
+      ],
+      "short": [
+        "글 · 의사 이윤현 진료총괄원장",
+        "외과 전문의",
+        "서울대학교 의과대학 졸업",
+        "전) 청와대 의무실장(대통령 수행주치의)",
+        "전) 분당서울대학교병원 외래진료교수"
+      ]
+    },
+    "en": {
+      "headline": "LEE YOONHYUN, MD | Chief Medical Officer | Board-Certified General Surgeon",
+      "full": [
+        "Chief Medical Officer, HERNE Clinic",
+        "Former Physician, Vellicell Clinic",
+        "Former Physician, BLS Clinic (Main Branch)",
+        "Former Head of the Medical Office, Cheong Wa Dae (Korean Presidential Office) — Accompanying Physician to the President",
+        "Former Clinical Professor (Outpatient Care), Seoul National University Bundang Hospital"
+      ],
+      "education_title": "Education & Training",
+      "education_list": [
+        "Graduated, Seoul National University College of Medicine",
+        "Surgical Residency, Seoul National University Bundang Hospital"
+      ],
+      "short": [
+        "Written by LEE YOONHYUN, MD | Chief Medical Officer",
+        "Board-Certified General Surgeon",
+        "Graduated, Seoul National University College of Medicine",
+        "Former Head of the Medical Office, Cheong Wa Dae (Korean Presidential Office) — Accompanying Physician to the President",
+        "Former Clinical Professor (Outpatient Care), Seoul National University Bundang Hospital"
+      ]
+    },
+    "ja": {
+      "headline": "医師 李允賢（イ・ユンヒョン）診療統括院長｜外科専門医",
+      "full": [
+        "現 HERNEクリニック 診療統括院長",
+        "元 Vellicell Clinic 医師",
+        "元 BLS Clinic 本院 医師",
+        "元 青瓦台（韓国大統領府）医務室長（大統領随行主治医）",
+        "元 盆唐ソウル大学病院 外来診療教授"
+      ],
+      "education_title": "学歴・研修",
+      "education_list": [
+        "ソウル大学校医科大学 卒業",
+        "盆唐ソウル大学病院 外科専攻医課程 修了"
+      ],
+      "short": [
+        "文・医師 李允賢（イ・ユンヒョン）診療統括院長",
+        "外科専門医",
+        "ソウル大学校医科大学 卒業",
+        "元 青瓦台（韓国大統領府）医務室長（大統領随行主治医）",
+        "元 盆唐ソウル大学病院 外来診療教授"
+      ]
+    },
+    "zh_tw": {
+      "headline": "李允賢 醫師｜醫療總監｜外科專科醫師",
+      "full": [
+        "現 HERNE診所 醫療總監",
+        "前 Vellicell Clinic 醫師",
+        "前 BLS Clinic 總院 醫師",
+        "前 青瓦台（韓國總統府）醫務室主任（總統隨行主治醫師）",
+        "前 盆唐首爾大學醫院 門診教授"
+      ],
+      "education_title": "學歷・培訓",
+      "education_list": [
+        "首爾大學醫學院 畢業",
+        "盆唐首爾大學醫院 外科住院醫師訓練 結業"
+      ],
+      "short": [
+        "作者・李允賢 醫師｜醫療總監",
+        "外科專科醫師",
+        "首爾大學醫學院 畢業",
+        "前 青瓦台（韓國總統府）醫務室主任（總統隨行主治醫師）",
+        "前 盆唐首爾大學醫院 門診教授"
+      ]
+    },
+    "zh_cn": {
+      "headline": "李允贤 医生｜医疗总监｜外科专科医生",
+      "full": [
+        "现 HERNE诊所 医疗总监",
+        "前 Vellicell Clinic 医生",
+        "前 BLS Clinic 总院 医生",
+        "前 青瓦台（韩国总统府）医务室主任（总统随行主治医生）",
+        "前 盆唐首尔大学医院 门诊教授"
+      ],
+      "education_title": "学历・培训",
+      "education_list": [
+        "首尔大学医学院 毕业",
+        "盆唐首尔大学医院 外科住院医师培训 结业"
+      ],
+      "short": [
+        "作者・李允贤 医生｜医疗总监",
+        "外科专科医生",
+        "首尔大学医学院 毕业",
+        "前 青瓦台（韩国总统府）医务室主任（总统随行主治医生）",
+        "前 盆唐首尔大学医院 门诊教授"
+      ]
+    },
+    "th": {
+      "headline": "นพ.อี ยุนฮยอน (LEE YOONHYUN)｜ผู้อำนวยการฝ่ายการแพทย์｜แพทย์ผู้เชี่ยวชาญด้านศัลยศาสตร์ทั่วไป",
+      "full": [
+        "ปัจจุบัน ผู้อำนวยการฝ่ายการแพทย์ คลินิก HERNE",
+        "อดีตแพทย์ Vellicell Clinic",
+        "อดีตแพทย์ BLS Clinic (สาขาหลัก)",
+        "อดีตหัวหน้าสำนักงานการแพทย์ ชองวาแด (ทำเนียบประธานาธิบดีเกาหลีใต้) — แพทย์ผู้ติดตามประธานาธิบดี",
+        "อดีตศาสตราจารย์คลินิก (แผนกผู้ป่วยนอก) โรงพยาบาลมหาวิทยาลัยแห่งชาติโซล บุนดัง"
+      ],
+      "education_title": "การศึกษาและการฝึกอบรม",
+      "education_list": [
+        "สำเร็จการศึกษา คณะแพทยศาสตร์ มหาวิทยาลัยแห่งชาติโซล",
+        "แพทย์ประจำบ้านสาขาศัลยศาสตร์ โรงพยาบาลมหาวิทยาลัยแห่งชาติโซล บุนดัง"
+      ],
+      "short": [
+        "เขียนโดย นพ.อี ยุนฮยอน (LEE YOONHYUN) ผู้อำนวยการฝ่ายการแพทย์",
+        "แพทย์ผู้เชี่ยวชาญด้านศัลยศาสตร์ทั่วไป",
+        "สำเร็จการศึกษา คณะแพทยศาสตร์ มหาวิทยาลัยแห่งชาติโซล",
+        "อดีตหัวหน้าสำนักงานการแพทย์ ชองวาแด (ทำเนียบประธานาธิบดีเกาหลีใต้) — แพทย์ผู้ติดตามประธานาธิบดี",
+        "อดีตศาสตราจารย์คลินิก (แผนกผู้ป่วยนอก) โรงพยาบาลมหาวิทยาลัยแห่งชาติโซล บุนดัง"
+      ]
+    }
+  }
 }

@@ -22,12 +22,15 @@ channels = f'''        <h3 class="chan-title">다른 채널</h3>
 {chan}
         </ul>'''
 signature = '        <p class="signature">' + "<br>".join(esc(x) for x in ko["short"]) + "</p>"
+now = next((x for x in ko["full"] if x.startswith("현)")), "")
+now = now[2:].strip()
+works, _, job = now.rpartition(" ")          # "에르네의원(HERNE Clinic) 진료총괄원장" → 병원, 직함
 person = {
   "@type": ["Person", "Physician"], "@id": "https://drleeyoonhyun.com/#person",
   "name": c["name"], "alternateName": c["name_en"], "url": "https://drleeyoonhyun.com/",
-  "jobTitle": "진료총괄원장", "medicalSpecialty": "Surgery",
+  "jobTitle": job or "진료총괄원장", "medicalSpecialty": "Surgery",
   "description": " / ".join([ko["headline"]] + ko["full"] + [ko["education"]]),
-  "worksFor": {"@type": "MedicalClinic", "name": "에르네의원(HERNE Clinic)"},
+  "worksFor": {"@type": "MedicalClinic", "name": works or now},
   "alumniOf": [{"@type": "CollegeOrUniversity", "name": "서울대학교 의과대학"}, {"@type": "Hospital", "name": "분당서울대학교병원"}],
   "hasOccupation": {"@type": "Occupation", "name": "외과 전문의"},
   "sameAs": [x["url"] for x in c["channels"]]
