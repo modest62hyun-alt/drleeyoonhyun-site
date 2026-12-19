@@ -54,6 +54,6 @@ llms = f"""# {c['name']} ({c['name_en']})
 피부·미용 시술을 논문과 근거로 설명하는 의학 칼럼 사이트. 모든 칼럼에 참고문헌을 붙입니다.
 
 ## 경력
-""" + "\n".join(f"- {x}" for x in ko["full"] + [ko["education"]]) + "\n\n## 채널\n" + "\n".join(f"- {x['label']}: {x['url']}" for x in c["channels"]) + "\n\n## 칼럼\n- https://drleeyoonhyun.com/#columns\n" + "".join(f"- {t}: https://drleeyoonhyun.com/columns/{p.name}\n" for p, t in sorted(((p, (re.search(r"<h1>(.*?)</h1>", p.read_text(encoding='utf-8'), re.S) or [None, p.stem])[1]) for p in (root/"columns").glob("*.html")), key=lambda x: x[0].name))
+""" + "\n".join(f"- {x}" for x in ko["full"] + [ko["education"]]) + "\n\n## 채널\n" + "\n".join(f"- {x['label']}: {x['url']}" for x in c["channels"]) + "\n\n## 칼럼\n- https://drleeyoonhyun.com/#columns\n" + "".join(f"- {t}: https://drleeyoonhyun.com/columns/{p.stem}\n" for p, t in sorted(((p, (re.search(r"<h1>(.*?)</h1>", p.read_text(encoding='utf-8'), re.S) or [None, p.stem])[1]) for p in (root/"columns").glob("*.html")), key=lambda x: x[0].name))
 (root/"llms.txt").write_text(llms, encoding="utf-8")
 print("완료:", ", ".join(f.name for f in files))
