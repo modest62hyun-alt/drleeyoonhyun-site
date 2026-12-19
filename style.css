@@ -1,13 +1,15 @@
-/* drleeyoonhyun.com — 의학 저널 목차 콘셉트 */
+/* drleeyoonhyun.com — 피부 단면 콘셉트 */
 :root{
-  --paper:#FAFCFB; --ink:#10252C; --soft:#4E6369; --rule:#CFDCDA;
-  --scrub:#2F6F62; --scrub-tint:#E6F0ED; --chart:#1F4E79;
+  --paper:#F7F9F9; --ink:#132326; --soft:#556A6D; --rule:#D6E0DF;
+  --deep:#0E2C30; --deep-ink:#E8F1EF; --deep-soft:#93B2AE;
+  --scrub:#2F7464; --scrub-tint:#E3EFEB; --chart:#1F4E79;
+  --skin1:#E9D3C6; --skin2:#D9B5A4; --skin3:#EEDFB9; --skin4:#B98B7A;
   --serif:"Noto Serif KR",Georgia,serif;
-  --sans:Pretendard,"Apple SD Gothic Neo",system-ui,sans-serif;
+  --sans:"Pretendard Variable",Pretendard,"Apple SD Gothic Neo",system-ui,sans-serif;
 }
 @media (prefers-color-scheme:dark){:root{
-  --paper:#0F1A1D; --ink:#E4ECEB; --soft:#9DB1B0; --rule:#2A3B3F;
-  --scrub:#7CC2B0; --scrub-tint:#183229; --chart:#8DB8E0;
+  --paper:#0F1A1C; --ink:#E4ECEB; --soft:#9DB1B0; --rule:#26383B;
+  --scrub:#7CC2B0; --scrub-tint:#172F29; --chart:#8DB8E0;
 }}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -17,23 +19,25 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--scrub);outline-offs
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
 
 /* 머리 */
-.masthead{display:flex;justify-content:space-between;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--ink)}
-.masthead .brand{font-family:var(--serif);font-weight:600;font-size:17px;letter-spacing:.08em;text-decoration:none}
-.masthead nav{display:flex;gap:22px;font-size:15px}
-.masthead nav a{text-decoration:none;color:var(--soft)}
-.masthead nav a:hover{color:var(--ink)}
+.masthead{display:flex;justify-content:space-between;align-items:center;padding:26px 0}
+.masthead .brand{font-weight:600;font-size:15px;letter-spacing:.22em;text-decoration:none}
+.masthead nav{display:flex;gap:26px;font-size:15px}
+.masthead nav a{text-decoration:none;opacity:.7}
+.masthead nav a:hover{opacity:1}
 
-/* 첫 화면 */
-.hero{padding:72px 0 56px;border-bottom:1px solid var(--rule);display:grid;grid-template-columns:1fr auto;gap:40px;align-items:end}
-.hero h1{font-family:var(--serif);font-weight:700;font-size:clamp(44px,8.5vw,96px);line-height:1.08;letter-spacing:-.02em;margin:0}
-.hero .pledge{max-width:30em;margin:28px 0 0;font-size:19px;color:var(--soft)}
-.hero .pledge strong{color:var(--ink);font-weight:600}
-.rx{font-family:var(--serif);font-size:15px;color:var(--soft);text-align:right;line-height:1.6;border-left:3px solid var(--scrub);padding-left:16px}
-.rx b{display:block;color:var(--ink);font-size:20px;font-weight:600}
+/* 첫 화면: 어두운 바탕 + 피부 단면 */
+.hero-band{background:var(--deep);color:var(--deep-ink)}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:56px;align-items:center;padding:56px 0 88px}
+.hero h1{font-weight:200;font-size:clamp(36px,5.6vw,64px);line-height:1.22;letter-spacing:-.035em;margin:0}
+.hero .pledge{max-width:28em;margin:28px 0 0;font-size:17px;color:var(--deep-soft);font-weight:400}
+.hero .sign{margin:40px 0 0;padding-top:20px;border-top:1px solid rgba(232,241,239,.18);font-size:15px;color:var(--deep-soft)}
+.hero .sign b{display:block;color:var(--deep-ink);font-weight:600;font-size:17px;margin-bottom:2px}
+.section{display:block;width:100%;height:auto}
+.section text{font-family:var(--sans)}
 
 /* 본문 그리드 */
 .body-grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:56px;padding:48px 0 80px}
-.section-title{font-family:var(--serif);font-size:24px;font-weight:600;margin:0 0 6px}
+.section-title{font-size:22px;font-weight:600;letter-spacing:-.01em;margin:0 0 6px}
 .section-note{color:var(--soft);font-size:15px;margin:0 0 20px}
 
 /* 목차 */
@@ -41,15 +45,15 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--scrub);outline-offs
 .toc li{border-bottom:1px solid var(--rule)}
 .toc a{display:grid;grid-template-columns:88px 1fr;gap:20px;padding:22px 0;text-decoration:none}
 .toc time{font-size:14px;color:var(--soft);padding-top:4px;font-variant-numeric:tabular-nums}
-.toc h3{font-family:var(--serif);font-size:21px;font-weight:600;line-height:1.45;margin:0}
+.toc h3{font-size:20px;letter-spacing:-.01em;font-weight:600;line-height:1.45;margin:0}
 .toc a:hover h3{color:var(--scrub)}
 .toc p{margin:6px 0 0;font-size:15px;color:var(--soft)}
 .toc .refs{display:inline-block;margin-top:10px;font-size:13px;color:var(--scrub);background:var(--scrub-tint);padding:2px 10px;border-radius:3px}
-.toc-empty{border-top:2px solid var(--ink);padding:32px 0;color:var(--soft)}
+.toc-empty{border-top:2px solid var(--ink);padding:28px 0;color:var(--soft);margin:0}
 
 /* 저자 */
 .author{border-top:2px solid var(--ink);padding-top:20px}
-.author .who{font-family:var(--serif);font-size:22px;font-weight:600;margin:0}
+.author .who{font-size:21px;font-weight:600;margin:0}
 .author .spec{color:var(--scrub);font-weight:600;margin:2px 0 18px;font-size:15px}
 .timeline{list-style:none;margin:0;padding:0 0 0 18px;border-left:1px solid var(--rule);font-size:15px}
 .timeline li{position:relative;padding:0 0 14px}
@@ -79,8 +83,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--scrub);outline-offs
 footer{border-top:1px solid var(--rule);padding:28px 0 40px;font-size:13.5px;color:var(--soft)}
 
 @media (max-width:760px){
-  .hero{grid-template-columns:1fr;padding:48px 0 40px}
-  .rx{text-align:left}
+  .hero{grid-template-columns:1fr;gap:40px;padding:32px 0 64px}
   .body-grid{grid-template-columns:1fr;gap:48px}
   .toc a{grid-template-columns:1fr;gap:4px}
 }
