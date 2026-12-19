@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>{{제목}} | 이윤현의 의학 칼럼</title>
+<meta name="description" content="{{한 줄 요약}}">
+<link rel="canonical" href="https://drleeyoonhyun.com/columns/{{주소}}.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"MedicalWebPage",
+  "headline":"{{제목}}",
+  "description":"{{한 줄 요약}}",
+  "datePublished":"{{YYYY-MM-DD}}",
+  "dateModified":"{{YYYY-MM-DD}}",
+  "inLanguage":"ko",
+  "author":{"@id":"https://drleeyoonhyun.com/#person","@type":"Physician","name":"이윤현","jobTitle":"진료총괄원장","medicalSpecialty":"Surgery"},
+  "reviewedBy":{"@id":"https://drleeyoonhyun.com/#person"},
+  "about":{"@type":"MedicalProcedure","name":"{{시술명}}"},
+  "citation":["{{참고문헌 1}}","{{참고문헌 2}}"]
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <header class="masthead">
+    <a class="brand" href="/">LEE YOONHYUN</a>
+    <nav aria-label="주 메뉴"><a href="/#columns">칼럼</a><a href="/#author">저자</a></nav>
+  </header>
+
+  <article class="article">
+    <p class="kicker">{{분류}}</p>
+    <h1>{{제목}}</h1>
+    <div class="byline">
+      <span>글 이윤현 진료총괄원장(외과 전문의)</span>
+      <time datetime="{{YYYY-MM-DD}}">{{YYYY년 M월 D일}}</time>
+      <span>참고문헌 {{n}}편</span>
+    </div>
+
+    <section class="answer">
+      <h2>먼저 결론</h2>
+      <p>{{질문에 대한 답을 2~3문장으로}}</p>
+    </section>
+
+    <h2>{{질문 1}}</h2>
+    <p>{{본문}}<sup><a href="#ref1">1</a></sup></p>
+
+    <h2>{{질문 2}}</h2>
+    <p>{{본문}}<sup><a href="#ref2">2</a></sup></p>
+
+    <section class="references">
+      <h2>참고문헌</h2>
+      <ol>
+        <li id="ref1">{{저자. 제목. 학술지. 연도;권(호):쪽. doi}}</li>
+        <li id="ref2">{{저자. 제목. 학술지. 연도;권(호):쪽. doi}}</li>
+      </ol>
+    </section>
+
+    <p class="signature"><b>이윤현 진료총괄원장</b><br>외과 전문의 / 서울대학교 의과대학 졸업 / 전) 청와대 의무실장(대통령 수행주치의) / 전) 분당서울대학교병원 외래진료교수</p>
+  </article>
+</div>
+<footer><div class="wrap">이 글은 일반적인 의학 정보이며 개인 진료를 대신하지 않습니다.</div></footer>
+</body>
+</html>
