@@ -106,3 +106,4 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;font-size:13.5px;col
 .langs a[aria-current]{color:var(--ink);font-weight:600}
 .masthead{flex-wrap:wrap}
 @media (max-width:760px){.hero{grid-template-columns:1fr;gap:24px}.hero-art{margin:0 auto;max-width:420px}.langs{justify-content:flex-start}}
+.langs{align-items:center}.langs .globe{width:16px;height:16px;color:var(--soft);margin-right:-4px}

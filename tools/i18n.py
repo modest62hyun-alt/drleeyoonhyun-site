@@ -175,7 +175,9 @@ def switcher(cur, path, langs):
         cls = ' aria-current="true"' if l == cur else ""
         a.append(f'<a href="{href}" hreflang="{LANGS[l]["hl"]}" lang="{LANGS[l]["html"]}"{cls}>{LANGS[l]["menu"]}</a>')
     label = "언어" if cur == "ko" else UI[cur]["lang"]
-    return f'<nav class="langs" aria-label="{esc(label)}">' + "".join(a) + "</nav>"
+    globe = ('<svg class="globe" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6">'
+             '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9s1.2-6.4 3.8-9z"/></svg>')
+    return f'<nav class="langs" aria-label="{esc(label)}">{globe}' + "".join(a) + "</nav>"
 
 def split_head(h):
     return [p.strip() for p in re.split(r"\s*[|｜]\s*", h) if p.strip()]
