@@ -1,0 +1,1080 @@
+{
+ "칼럼": {
+  "en": "Columns",
+  "ja": "コラム",
+  "zh_tw": "專欄",
+  "th": "บทความ",
+  "zh_cn": "专栏"
+ },
+ "저자": {
+  "en": "Author",
+  "ja": "著者",
+  "zh_tw": "作者",
+  "th": "ผู้เขียน",
+  "zh_cn": "作者"
+ },
+ "먼저 결론": {
+  "en": "The short answer",
+  "ja": "まず結論",
+  "zh_tw": "先說結論",
+  "th": "สรุปก่อน",
+  "zh_cn": "先说结论"
+ },
+ "임상 적용 시 고려점": {
+  "en": "Clinical considerations",
+  "ja": "臨床応用での考慮点",
+  "zh_tw": "臨床應用時的考量",
+  "th": "ข้อพิจารณาในการใช้ทางคลินิก",
+  "zh_cn": "临床应用时的考量"
+ },
+ "한계": {
+  "en": "Limitations",
+  "ja": "限界",
+  "zh_tw": "限制",
+  "th": "ข้อจำกัด",
+  "zh_cn": "限制"
+ },
+ "맺음": {
+  "en": "Closing",
+  "ja": "結び",
+  "zh_tw": "結語",
+  "th": "บทส่งท้าย",
+  "zh_cn": "结语"
+ },
+ "참고문헌": {
+  "en": "References",
+  "ja": "参考文献",
+  "zh_tw": "參考文獻",
+  "th": "เอกสารอ้างอิง",
+  "zh_cn": "参考文献"
+ },
+ "이 글은 일반적인 의학 정보이며 개인 진료를 대신하지 않습니다.": {
+  "en": "This article is general medical information and does not replace individual medical care.",
+  "ja": "この記事は一般的な医学情報であり、個別の診療に代わるものではありません。",
+  "zh_tw": "本文為一般醫學資訊，不能取代個別診療。",
+  "th": "บทความนี้เป็นข้อมูลทางการแพทย์ทั่วไป และไม่สามารถใช้แทนการตรวจรักษาเฉพาะบุคคลได้",
+  "zh_cn": "本文为一般医学资讯，不能取代个别诊疗。"
+ },
+ "주 메뉴": {
+  "en": "Main menu",
+  "ja": "メインメニュー",
+  "zh_tw": "主選單",
+  "th": "เมนูหลัก",
+  "zh_cn": "主选单"
+ },
+ "진료총괄원장": {
+  "en": "Chief Medical Officer",
+  "ja": "診療統括院長",
+  "zh_tw": "醫療總監",
+  "zh_cn": "医疗总监",
+  "th": "ผู้อำนวยการฝ่ายการแพทย์"
+ },
+ "의학 칼럼 · 스킨부스터": {
+  "en": "Medical column · Skin boosters",
+  "ja": "医学コラム・スキンブースター",
+  "zh_tw": "醫學專欄・皮膚助推劑",
+  "zh_cn": "医学专栏・皮肤助推剂",
+  "th": "บทความทางการแพทย์ · สกินบูสเตอร์"
+ },
+ "PN·PDLLA·PLLA는 어디에 얼마나 넣는가: 성분별 주입 층·농도·간격과 결절을 줄이는 설정": {
+  "en": "PN, PDLLA and PLLA: Where and How Much? Injection Layer, Concentration and Interval by Ingredient, and Settings That Reduce Nodules",
+  "ja": "PN・PDLLA・PLLAはどこにどれだけ入れるか：成分別の注入層・濃度・間隔と結節を減らす設定",
+  "zh_tw": "PN・PDLLA・PLLA該注入哪裡、注入多少：各成分的注入層次・濃度・間隔與減少結節的設定",
+  "zh_cn": "PN・PDLLA・PLLA该注射到哪里、注射多少：各成分的注射层次・浓度・间隔与减少结节的设置",
+  "th": "PN · PDLLA · PLLA ควรฉีดที่ไหนและเท่าไร: ชั้นที่ฉีด ความเข้มข้น และระยะห่างตามชนิดสาร กับการตั้งค่าที่ช่วยลดก้อน (nodule)"
+ },
+ "참고문헌 10편": {
+  "en": "10 references",
+  "ja": "参考文献 10件",
+  "zh_tw": "參考文獻 10篇",
+  "zh_cn": "参考文献 10篇",
+  "th": "เอกสารอ้างอิง 10 รายการ"
+ },
+ "PN, PDLLA, PLLA는 흔히 같은 스킨부스터로 묶이지만 작용 방식이 다르다. PN은 수분을 머금는 하이드로겔과 세포외기질 구조 지지가 중심이고 ": {
+  "en": "PN, PDLLA and PLLA are often grouped together as skin boosters, but they work differently. PN centres on a water-holding hydrogel and structural support of the extracellular matrix ",
+  "ja": "PN、PDLLA、PLLAはしばしば同じスキンブースターとしてまとめられるが、作用の仕方は異なる。PNは水分を抱えるハイドロゲルと細胞外マトリックスの構造的支持が中心であり ",
+  "zh_tw": "PN、PDLLA、PLLA常被歸為同一類皮膚助推劑，但作用方式不同。PN以保水的水凝膠與細胞外基質的結構支持為主 ",
+  "zh_cn": "PN、PDLLA、PLLA常被归为同一类皮肤助推剂，但作用方式不同。PN以保水的水凝胶与细胞外基质的结构支持为主 ",
+  "th": "PN, PDLLA และ PLLA มักถูกจัดรวมเป็นสกินบูสเตอร์กลุ่มเดียวกัน แต่กลไกการทำงานต่างกัน PN เน้นไฮโดรเจลที่อุ้มน้ำและการพยุงโครงสร้างของเมทริกซ์นอกเซลล์ "
+ },
+ ", PDLLA와 PLLA는 대식세포·섬유모세포 반응을 거쳐 콜라겐 생성을 자극하는 생체자극제로 설명된다 ": {
+  "en": ", while PDLLA and PLLA are described as biostimulators that stimulate collagen production through macrophage and fibroblast responses ",
+  "ja": "、PDLLAとPLLAはマクロファージ・線維芽細胞の反応を介してコラーゲン産生を刺激するバイオスティミュレーターとして説明される ",
+  "zh_tw": "；PDLLA與PLLA則被描述為透過巨噬細胞・纖維母細胞反應刺激膠原蛋白生成的生物刺激劑 ",
+  "zh_cn": "；PDLLA与PLLA则被描述为通过巨噬细胞・成纤维细胞反应刺激胶原蛋白生成的生物刺激剂 ",
+  "th": " ส่วน PDLLA และ PLLA ถูกอธิบายว่าเป็นสารกระตุ้นชีวภาพ (biostimulator) ที่กระตุ้นการสร้างคอลลาเจนผ่านการตอบสนองของแมคโครฟาจและไฟโบรบลาสต์ "
+ },
+ "작용 방식이 다르니 권고 층도 다르다. PN 합의문은 진피 내 ": {
+  "en": "Because they work differently, the recommended layers also differ. The PN consensus recommends intradermal injection ",
+  "ja": "作用の仕方が異なるため、推奨される層も異なる。PNのコンセンサスは真皮内 ",
+  "zh_tw": "作用方式不同，建議的層次也不同。PN共識建議真皮內注射 ",
+  "zh_cn": "作用方式不同，建议的层次也不同。PN共识建议真皮内注射 ",
+  "th": "เมื่อกลไกต่างกัน ชั้นที่แนะนำก็ต่างกันด้วย ฉันทามติของ PN แนะนำให้ฉีดในชั้นหนังแท้ "
+ },
+ ", PDLLA 합의문은 얕은 피하를 기본으로 하고 ": {
+  "en": ", the PDLLA consensus takes the superficial subcutaneous layer as the default ",
+  "ja": "、PDLLAのコンセンサスは皮下浅層を基本とし ",
+  "zh_tw": "，PDLLA共識以淺層皮下為基本 ",
+  "zh_cn": "，PDLLA共识以浅层皮下为基本 ",
+  "th": " ฉันทามติของ PDLLA ใช้ชั้นใต้ผิวหนังระดับตื้นเป็นหลัก "
+ },
+ ", PLLA 미국 라벨은 얕은 주입을 피하라고 적는다 ": {
+  "en": ", and the US PLLA label states that superficial injection should be avoided ",
+  "ja": "、PLLAの米国ラベルは浅い注入を避けるよう記載している ",
+  "zh_tw": "，PLLA的美國仿單則寫明應避免淺層注射 ",
+  "zh_cn": "，PLLA的美国说明书则写明应避免浅层注射 ",
+  "th": " และฉลากของ PLLA ในสหรัฐฯ ระบุให้หลีกเลี่ยงการฉีดตื้น "
+ },
+ "시술 간격도 PN은 14일 또는 21일 ": {
+  "en": "Session intervals also differ: 14 or 21 days for PN ",
+  "ja": "施術間隔もPNは14日または21日 ",
+  "zh_tw": "療程間隔也不同：PN為14天或21天 ",
+  "zh_cn": "疗程间隔也不同：PN为14天或21天 ",
+  "th": "ระยะห่างระหว่างครั้งก็ต่างกัน: PN คือ 14 วันหรือ 21 วัน "
+ },
+ ", PDLLA는 최소 30일 ": {
+  "en": ", at least 30 days for PDLLA ",
+  "ja": "、PDLLAは最低30日 ",
+  "zh_tw": "，PDLLA至少30天 ",
+  "zh_cn": "，PDLLA至少30天 ",
+  "th": " PDLLA อย่างน้อย 30 วัน "
+ },
+ ", PLLA 라벨 연구는 3~4주로 ": {
+  "en": ", and 3–4 weeks in the PLLA label studies ",
+  "ja": "、PLLAのラベル研究は3~4週と ",
+  "zh_tw": "，PLLA仿單研究為3~4週 ",
+  "zh_cn": "，PLLA说明书研究为3~4周 ",
+  "th": " และในงานวิจัยตามฉลากของ PLLA คือ 3~4 สัปดาห์ "
+ },
+ " 서로 다르다.": {
+  "en": ".",
+  "ja": "それぞれ異なる。",
+  "zh_tw": "，各不相同。",
+  "zh_cn": "，各不相同。",
+  "th": " ซึ่งแตกต่างกัน"
+ },
+ "결절은 재구성 부피, 주입 층, 지점당 용량, 분산(마사지)과 이어져 설명되지만 ": {
+  "en": "Nodules are explained in connection with reconstitution volume, injection layer, volume per point and dispersion (massage) ",
+  "ja": "結節は再構成量、注入層、注入点あたりの量、分散（マッサージ）と結びつけて説明されるが ",
+  "zh_tw": "結節被認為與復溶體積、注射層次、每點注射量及分散（按摩）有關 ",
+  "zh_cn": "结节被认为与复溶体积、注射层次、每点注射量及分散（按摩）有关 ",
+  "th": "ก้อน (nodule) ถูกอธิบายโดยเชื่อมโยงกับปริมาตรการผสมละลาย ชั้นที่ฉีด ปริมาณต่อจุด และการกระจายตัว (การนวด) "
+ },
+ ", 그 근거 대부분은 비교 연구가 아니라 합의문·라벨·후향 기록·사례 보고다.": {
+  "en": ", but most of that evidence comes from consensus statements, labels, retrospective records and case reports rather than comparative studies.",
+  "ja": "、その根拠の大半は比較研究ではなく、コンセンサス・ラベル・後ろ向き記録・症例報告である。",
+  "zh_tw": "，但這些根據大多不是比較研究，而是共識・仿單・回溯性紀錄・病例報告。",
+  "zh_cn": "，但这些依据大多不是比较研究，而是共识・说明书・回顾性记录・病例报告。",
+  "th": " แต่หลักฐานส่วนใหญ่ไม่ใช่งานวิจัยเปรียบเทียบ หากเป็นฉันทามติ ฉลากผลิตภัณฑ์ บันทึกย้อนหลัง และรายงานผู้ป่วย"
+ },
+ "배경: 한 단어로 묶이는 서로 다른 재료": {
+  "en": "Background: different materials under one name",
+  "ja": "背景：一つの言葉でまとめられる異なる素材",
+  "zh_tw": "背景：被一個名詞概括的不同材料",
+  "zh_cn": "背景：被一个名词概括的不同材料",
+  "th": "ภูมิหลัง: วัสดุที่ต่างกันแต่ถูกเรียกด้วยคำเดียว"
+ },
+ "진료실에서 PN, PDLLA, PLLA는 한 범주로 이야기되는 일이 많다. 그러나 성분마다 기대하는 반응과 놓아야 할 층이 다르면, 같은 한 병이라도 희석·깊이·간격을 다르게 잡아야 한다. 이 글은 성분별 권고가 왜 갈리는지, 결절 같은 문제가 설정값과 어떻게 이어지는지를 근거의 종류와 함께 정리한다.": {
+  "en": "In clinic, PN, PDLLA and PLLA are often discussed as a single category. But if each ingredient is expected to produce a different response and belongs in a different layer, dilution, depth and interval need to be set differently even for the same single vial. This article sets out why the recommendations for each ingredient diverge and how problems such as nodules relate to the settings, together with the type of evidence behind each point.",
+  "ja": "診療室ではPN、PDLLA、PLLAが一つのカテゴリーとして語られることが多い。しかし成分ごとに期待する反応と置くべき層が異なれば、同じ一本であっても希釈・深さ・間隔を変える必要がある。本稿では成分別の推奨がなぜ分かれるのか、結節のような問題が設定値とどう結びつくのかを、根拠の種類とともに整理する。",
+  "zh_tw": "在診間裡，PN、PDLLA、PLLA常被當作同一類來討論。然而若各成分期待的反應與應放置的層次不同，即使是同一瓶，稀釋・深度・間隔也必須不同。本文整理各成分的建議為何不同，以及結節等問題與設定值的關係，並標示根據的類型。",
+  "zh_cn": "在诊室里，PN、PDLLA、PLLA常被当作同一类来讨论。然而若各成分期待的反应与应放置的层次不同，即使是同一瓶，稀释・深度・间隔也必须不同。本文整理各成分的建议为何不同，以及结节等问题与设置值的关系，并标示依据的类型。",
+  "th": "ในห้องตรวจ PN, PDLLA และ PLLA มักถูกพูดถึงเป็นกลุ่มเดียวกัน แต่หากแต่ละสารคาดหวังการตอบสนองต่างกันและต้องวางในชั้นต่างกัน แม้เป็นขวดเดียวกันก็ต้องตั้งค่าการเจือจาง ความลึก และระยะห่างให้ต่างกัน บทความนี้สรุปว่าทำไมคำแนะนำของแต่ละสารจึงต่างกัน และปัญหาอย่างก้อน (nodule) เชื่อมโยงกับค่าที่ตั้งอย่างไร พร้อมระบุชนิดของหลักฐาน"
+ },
+ "성분별 작용 방식: 수화·구조 지지와 콜라겐 자극": {
+  "en": "How each ingredient works: hydration and structural support versus collagen stimulation",
+  "ja": "成分別の作用：水分保持・構造的支持とコラーゲン刺激",
+  "zh_tw": "各成分的作用方式：保濕・結構支持與膠原蛋白刺激",
+  "zh_cn": "各成分的作用方式：保湿・结构支持与胶原蛋白刺激",
+  "th": "กลไกของแต่ละสาร: การให้ความชุ่มชื้น · การพยุงโครงสร้าง กับการกระตุ้นคอลลาเจน"
+ },
+ " PN은 PDRN보다 사슬이 길고, 점도가 높은 다공성 3차원 구조를 이룬다고 설명된다 ": {
+  "en": " PN has longer chains than PDRN and is described as forming a highly viscous, porous 3D structure ",
+  "ja": " PNはPDRNより鎖が長く、粘度の高い多孔性の3次元構造をつくると説明される ",
+  "zh_tw": " PN的鏈比PDRN長，被描述為形成高黏度的多孔性3維結構 ",
+  "zh_cn": " PN的链比PDRN长，被描述为形成高黏度的多孔性3维结构 ",
+  "th": " PN มีสายยาวกว่า PDRN และถูกอธิบายว่าสร้างโครงสร้างรูพรุน 3 มิติที่มีความหนืดสูง "
+ },
+ ". 수분 함량이 높아 하이드로겔을 만들고 피부 수화와 점탄성 회복에 기여한다는 것이 주된 설명이다 ": {
+  "en": ". Its high water content lets it form a hydrogel, and the main explanation is that it contributes to skin hydration and recovery of viscoelasticity ",
+  "ja": "。水分含量が高くハイドロゲルを形成し、皮膚の水分保持と粘弾性の回復に寄与するというのが主な説明である ",
+  "zh_tw": "。其含水量高，可形成水凝膠，主要的說法是有助於皮膚保濕與黏彈性的恢復 ",
+  "zh_cn": "。其含水量高，可形成水凝胶，主要的说法是有助于皮肤保湿与黏弹性的恢复 ",
+  "th": " ด้วยปริมาณน้ำที่สูง จึงก่อตัวเป็นไฮโดรเจล และคำอธิบายหลักคือช่วยเรื่องความชุ่มชื้นของผิวและการฟื้นความยืดหยุ่นหนืด (viscoelasticity) "
+ },
+ ". 흔히 PN의 작용처럼 소개되는 A2A 아데노신 수용체 활성화는 같은 리뷰에서 PDRN의 기전으로 정리되어 있어 ": {
+  "en": ". A2A adenosine receptor activation, often presented as an action of PN, is described in the same review as a mechanism of PDRN ",
+  "ja": "。PNの作用のように紹介されることが多いA2Aアデノシン受容体の活性化は、同じレビューではPDRNの機序として整理されており ",
+  "zh_tw": "。常被介紹為PN作用的A2A腺苷受體活化，在同一篇綜述中被歸為PDRN的機轉 ",
+  "zh_cn": "。常被介绍为PN作用的A2A腺苷受体激活，在同一篇综述中被归为PDRN的机制 ",
+  "th": " การกระตุ้นตัวรับอะดีโนซีน A2A ซึ่งมักถูกนำเสนอว่าเป็นกลไกของ PN นั้น ในบทความทบทวนเดียวกันจัดเป็นกลไกของ PDRN "
+ },
+ ", 두 성분은 구분해 이해하는 편이 정확하다.": {
+  "en": ", so it is more accurate to keep the two apart.",
+  "ja": "、両成分は区別して理解するほうが正確である。",
+  "zh_tw": "，因此將兩種成分區分開來理解較為正確。",
+  "zh_cn": "，因此将两种成分区分开来理解较为准确。",
+  "th": " จึงควรแยกทั้งสองสารออกจากกันเพื่อความถูกต้อง"
+ },
+ " 노화 대식세포와 노화 생쥐 피부에서 PDLLA는 HSP90, HIF-1α, VEGF를 높였고, 혈관신생 신호와 TGF-β, 콜라겐 밀도, 진피 두께, 탄력을 증가시켰다 ": {
+  "en": " In aged macrophages and aged mouse skin, PDLLA raised HSP90, HIF-1α and VEGF, and increased angiogenic signalling, TGF-β, collagen density, dermal thickness and elasticity ",
+  "ja": " 老化マクロファージと老化マウスの皮膚で、PDLLAはHSP90、HIF-1α、VEGFを高め、血管新生シグナル、TGF-β、コラーゲン密度、真皮の厚さ、弾力を増加させた ",
+  "zh_tw": " 在老化巨噬細胞與老化小鼠皮膚中，PDLLA提高了HSP90、HIF-1α、VEGF，並增加血管新生訊號、TGF-β、膠原蛋白密度、真皮厚度與彈性 ",
+  "zh_cn": " 在老化巨噬细胞与老化小鼠皮肤中，PDLLA提高了HSP90、HIF-1α、VEGF，并增加血管新生信号、TGF-β、胶原蛋白密度、真皮厚度与弹性 ",
+  "th": " ในแมคโครฟาจที่เสื่อมตามวัยและผิวหนังของหนูสูงอายุ PDLLA เพิ่ม HSP90, HIF-1α และ VEGF รวมถึงเพิ่มสัญญาณการสร้างหลอดเลือดใหม่ TGF-β ความหนาแน่นของคอลลาเจน ความหนาของหนังแท้ และความยืดหยุ่น "
+ },
+ ". 같은 연구에서 PN과 CaHA도 같은 방향의 변화를 보였으나 PDLLA가 가장 컸다 ": {
+  "en": ". In the same study PN and CaHA showed changes in the same direction, but the effect of PDLLA was the largest ",
+  "ja": "。同じ研究でPNとCaHAも同じ方向の変化を示したが、PDLLAが最も大きかった ",
+  "zh_tw": "。同一研究中PN與CaHA也呈現相同方向的變化，但以PDLLA最大 ",
+  "zh_cn": "。同一研究中PN与CaHA也呈现相同方向的变化，但以PDLLA最大 ",
+  "th": " ในงานวิจัยเดียวกัน PN และ CaHA ก็แสดงการเปลี่ยนแปลงไปในทิศทางเดียวกัน แต่ PDLLA มากที่สุด "
+ },
+ ". 다만 동물 연구이므로 사람에서의 크기로 그대로 옮겨 읽기는 어렵다.": {
+  "en": ". However, as this is an animal study, the size of the effect cannot simply be carried over to humans.",
+  "ja": "。ただし動物研究であるため、ヒトでの大きさとしてそのまま読み替えるのは難しい。",
+  "zh_tw": "。不過這是動物研究，難以直接套用為人體上的效果大小。",
+  "zh_cn": "。不过这是动物研究，难以直接套用为人体上的效果大小。",
+  "th": " อย่างไรก็ตาม เนื่องจากเป็นงานวิจัยในสัตว์ จึงไม่อาจนำขนาดของผลไปใช้กับมนุษย์ได้โดยตรง"
+ },
+ " PLLA는 배양 섬유모세포에서 1형 콜라겐 생성을 높였고, 사람 조직 연구에서는 1형 콜라겐이 3개월째 65.5% 늘었다가 6개월에 약간 줄었다는 보고가 있다 ": {
+  "en": " PLLA increased type 1 collagen production in cultured fibroblasts, and a human tissue study reported that type 1 collagen rose by 65.5% at 3 months and then fell slightly at 6 months ",
+  "ja": " PLLAは培養線維芽細胞で1型コラーゲンの産生を高め、ヒト組織の研究では1型コラーゲンが3か月目に65.5%増え、6か月で若干減ったという報告がある ",
+  "zh_tw": " PLLA在培養的纖維母細胞中提高了第1型膠原蛋白的生成，人體組織研究則報告第1型膠原蛋白在第3個月增加65.5%，第6個月略為下降 ",
+  "zh_cn": " PLLA在培养的成纤维细胞中提高了1型胶原蛋白的生成，人体组织研究则报告1型胶原蛋白在第3个月增加65.5%，第6个月略有下降 ",
+  "th": " PLLA เพิ่มการสร้างคอลลาเจนชนิดที่ 1 ในไฟโบรบลาสต์ที่เพาะเลี้ยง และงานวิจัยในเนื้อเยื่อมนุษย์รายงานว่าคอลลาเจนชนิดที่ 1 เพิ่มขึ้น 65.5% ในเดือนที่ 3 แล้วลดลงเล็กน้อยในเดือนที่ 6 "
+ },
+ ". 다핵 거대세포가 입자를 둘러싸며, M2 대식세포 분극이 뚜렷한 염증 없이 콜라겐이 늘어나는 이유일 수 있다는 설명은 아직 가설 단계다 ": {
+  "en": ". Multinucleated giant cells surround the particles, and the idea that M2 macrophage polarisation may explain why collagen increases without overt inflammation is still a hypothesis ",
+  "ja": "。多核巨細胞が粒子を取り囲み、M2マクロファージの分極が明らかな炎症なしにコラーゲンが増える理由かもしれないという説明は、まだ仮説の段階である ",
+  "zh_tw": "。多核巨細胞會包圍顆粒，而M2巨噬細胞極化可能是膠原蛋白在沒有明顯發炎下增加之原因的說法，目前仍屬假說 ",
+  "zh_cn": "。多核巨细胞会包围颗粒，而M2巨噬细胞极化可能是胶原蛋白在没有明显炎症下增加之原因的说法，目前仍属假说 ",
+  "th": " เซลล์ยักษ์หลายนิวเคลียสล้อมรอบอนุภาค และคำอธิบายที่ว่าการเปลี่ยนขั้วของแมคโครฟาจเป็น M2 อาจเป็นเหตุให้คอลลาเจนเพิ่มขึ้นโดยไม่มีการอักเสบชัดเจนนั้น ยังเป็นเพียงสมมติฐาน "
+ },
+ "성분별 작용 방식과 권고 주입 층": {
+  "en": "Mechanism and recommended injection layer by ingredient",
+  "ja": "成分別の作用と推奨注入層",
+  "zh_tw": "各成分的作用方式與建議注射層次",
+  "zh_cn": "各成分的作用方式与建议注射层次",
+  "th": "กลไกและชั้นที่แนะนำให้ฉีดตามชนิดสาร"
+ },
+ "성분": {
+  "en": "Ingredient",
+  "ja": "成分",
+  "zh_tw": "成分",
+  "zh_cn": "成分",
+  "th": "สาร"
+ },
+ "작용 방식": {
+  "en": "Mechanism",
+  "ja": "作用",
+  "zh_tw": "作用方式",
+  "zh_cn": "作用方式",
+  "th": "กลไก"
+ },
+ "권고 층·기법": {
+  "en": "Recommended layer · technique",
+  "ja": "推奨層・手技",
+  "zh_tw": "建議層次・技術",
+  "zh_cn": "建议层次・技术",
+  "th": "ชั้นที่แนะนำ · เทคนิค"
+ },
+ "근거 종류": {
+  "en": "Type of evidence",
+  "ja": "根拠の種類",
+  "zh_tw": "根據類型",
+  "zh_cn": "依据类型",
+  "th": "ชนิดของหลักฐาน"
+ },
+ "수분을 머금는 하이드로겔": {
+  "en": "Water-holding hydrogel",
+  "ja": "水分を抱えるハイドロゲル",
+  "zh_tw": "保水的水凝膠",
+  "zh_cn": "保水的水凝胶",
+  "th": "ไฮโดรเจลที่อุ้มน้ำ"
+ },
+ "세포외기질 구조 지지 [1]": {
+  "en": "ECM structural support [1]",
+  "ja": "細胞外マトリックスの構造的支持 [1]",
+  "zh_tw": "細胞外基質結構支持 [1]",
+  "zh_cn": "细胞外基质结构支持 [1]",
+  "th": "พยุงโครงสร้างเมทริกซ์นอกเซลล์ [1]"
+ },
+ "진피 내": {
+  "en": "Intradermal",
+  "ja": "真皮内",
+  "zh_tw": "真皮內",
+  "zh_cn": "真皮内",
+  "th": "ในชั้นหนังแท้"
+ },
+ "미세 방울·선형 역행": {
+  "en": "Microdroplet · linear retrograde",
+  "ja": "マイクロドロップレット・線状逆行",
+  "zh_tw": "微滴・線性退針",
+  "zh_cn": "微滴・线性退针",
+  "th": "หยดเล็ก · ฉีดถอยเป็นเส้น"
+ },
+ "30~32G 바늘 [2]": {
+  "en": "30–32G needle [2]",
+  "ja": "30~32G針 [2]",
+  "zh_tw": "30~32G針 [2]",
+  "zh_cn": "30~32G针 [2]",
+  "th": "เข็ม 30~32G [2]"
+ },
+ "전문가 합의문 [2]": {
+  "en": "Expert consensus [2]",
+  "ja": "専門家コンセンサス [2]",
+  "zh_tw": "專家共識 [2]",
+  "zh_cn": "专家共识 [2]",
+  "th": "ฉันทามติผู้เชี่ยวชาญ [2]"
+ },
+ "체계적 고찰 [3]": {
+  "en": "Systematic review [3]",
+  "ja": "システマティックレビュー [3]",
+  "zh_tw": "系統性回顧 [3]",
+  "zh_cn": "系统评价 [3]",
+  "th": "การทบทวนอย่างเป็นระบบ [3]"
+ },
+ "(근거 낮음~중간)": {
+  "en": "(evidence low–moderate)",
+  "ja": "（根拠 低~中）",
+  "zh_tw": "（證據 低~中）",
+  "zh_cn": "（证据 低~中）",
+  "th": "(หลักฐานต่ำ~ปานกลาง)"
+ },
+ "대식세포 매개 혈관신생·": {
+  "en": "Macrophage-mediated angiogenesis ·",
+  "ja": "マクロファージを介した血管新生・",
+  "zh_tw": "巨噬細胞介導的血管新生・",
+  "zh_cn": "巨噬细胞介导的血管新生・",
+  "th": "การสร้างหลอดเลือดใหม่ผ่านแมคโครฟาจ ·"
+ },
+ "콜라겐 증가 (동물) [4]": {
+  "en": "collagen increase (animal) [4]",
+  "ja": "コラーゲン増加（動物）[4]",
+  "zh_tw": "膠原蛋白增加（動物）[4]",
+  "zh_cn": "胶原蛋白增加（动物）[4]",
+  "th": "คอลลาเจนเพิ่ม (ในสัตว์) [4]"
+ },
+ "얕은 피하가 기본": {
+  "en": "Superficial subcutaneous by default",
+  "ja": "皮下浅層が基本",
+  "zh_tw": "以淺層皮下為基本",
+  "zh_cn": "以浅层皮下为基本",
+  "th": "ชั้นใต้ผิวหนังตื้นเป็นหลัก"
+ },
+ "얼굴 최종 9~10 mL [5]": {
+  "en": "Face: final 9–10 mL [5]",
+  "ja": "顔は最終9~10 mL [5]",
+  "zh_tw": "臉部最終9~10 mL [5]",
+  "zh_cn": "面部最终9~10 mL [5]",
+  "th": "ใบหน้า ปริมาตรสุดท้าย 9~10 mL [5]"
+ },
+ "깊은 주입은 진한 현탁액": {
+  "en": "Deep injection: thicker suspension",
+  "ja": "深い注入は濃い懸濁液",
+  "zh_tw": "深層注射用較濃懸浮液",
+  "zh_cn": "深层注射用较浓悬浮液",
+  "th": "ฉีดลึกใช้สารแขวนลอยเข้มข้น"
+ },
+ "골막 위 볼루스 [6]": {
+  "en": "supraperiosteal bolus [6]",
+  "ja": "骨膜上にボーラス [6]",
+  "zh_tw": "骨膜上團注 [6]",
+  "zh_cn": "骨膜上团注 [6]",
+  "th": "ฉีดก้อนเหนือเยื่อหุ้มกระดูก [6]"
+ },
+ "전문가 합의문 [5]": {
+  "en": "Expert consensus [5]",
+  "ja": "専門家コンセンサス [5]",
+  "zh_tw": "專家共識 [5]",
+  "zh_cn": "专家共识 [5]",
+  "th": "ฉันทามติผู้เชี่ยวชาญ [5]"
+ },
+ "제조사 관련 서신 [6]": {
+  "en": "Manufacturer-linked letter [6]",
+  "ja": "製造元関係者のレター [6]",
+  "zh_tw": "製造商相關投書 [6]",
+  "zh_cn": "制造商相关来信 [6]",
+  "th": "จดหมายจากผู้เกี่ยวข้องกับผู้ผลิต [6]"
+ },
+ "섬유모세포 1형 콜라겐 증가": {
+  "en": "Fibroblast type 1 collagen increase",
+  "ja": "線維芽細胞の1型コラーゲン増加",
+  "zh_tw": "纖維母細胞第1型膠原蛋白增加",
+  "zh_cn": "成纤维细胞1型胶原蛋白增加",
+  "th": "ไฟโบรบลาสต์สร้างคอลลาเจนชนิดที่ 1 เพิ่ม"
+ },
+ "대식세포 관여는 가설 [7]": {
+  "en": "Macrophage role is a hypothesis [7]",
+  "ja": "マクロファージの関与は仮説 [7]",
+  "zh_tw": "巨噬細胞參與仍屬假說 [7]",
+  "zh_cn": "巨噬细胞参与仍属假说 [7]",
+  "th": "บทบาทของแมคโครฟาจเป็นสมมติฐาน [7]"
+ },
+ "깊은 진피·피하·골막 위": {
+  "en": "Deep dermis · subcutaneous · supraperiosteal",
+  "ja": "深い真皮・皮下・骨膜上",
+  "zh_tw": "深層真皮・皮下・骨膜上",
+  "zh_cn": "深层真皮・皮下・骨膜上",
+  "th": "หนังแท้ชั้นลึก · ใต้ผิวหนัง · เหนือเยื่อหุ้มกระดูก"
+ },
+ "얕은 주입은 피함 [8]": {
+  "en": "Avoid superficial injection [8]",
+  "ja": "浅い注入は避ける [8]",
+  "zh_tw": "避免淺層注射 [8]",
+  "zh_cn": "避免浅层注射 [8]",
+  "th": "หลีกเลี่ยงการฉีดตื้น [8]"
+ },
+ "미국 허가 라벨 [8]": {
+  "en": "US approved label [8]",
+  "ja": "米国承認ラベル [8]",
+  "zh_tw": "美國核准仿單 [8]",
+  "zh_cn": "美国批准说明书 [8]",
+  "th": "ฉลากที่ได้รับอนุมัติในสหรัฐฯ [8]"
+ },
+ "후향 차트 리뷰 [9]": {
+  "en": "Retrospective chart review [9]",
+  "ja": "後ろ向きカルテレビュー [9]",
+  "zh_tw": "回溯性病歷回顧 [9]",
+  "zh_cn": "回顾性病历回顾 [9]",
+  "th": "การทบทวนเวชระเบียนย้อนหลัง [9]"
+ },
+ "수치는 해외 합의문·미국 라벨 기준이며, 세 성분을 직접 비교한 연구가 아니다.": {
+  "en": "Figures follow overseas consensus statements and the US label; this is not a head-to-head comparison of the three ingredients.",
+  "ja": "数値は海外のコンセンサスと米国ラベルに基づき、三つの成分を直接比較した研究ではない。",
+  "zh_tw": "數值依據國外共識與美國仿單，並非直接比較三種成分的研究。",
+  "zh_cn": "数值依据国外共识与美国说明书，并非直接比较三种成分的研究。",
+  "th": "ตัวเลขอ้างอิงฉันทามติต่างประเทศและฉลากในสหรัฐฯ ไม่ใช่งานวิจัยที่เปรียบเทียบสารทั้งสามโดยตรง"
+ },
+ "그림 1. 성분별 작용 방식과 권고 주입 층": {
+  "en": "Figure 1. Mechanism and recommended injection layer by ingredient",
+  "ja": "図1. 成分別の作用と推奨注入層",
+  "zh_tw": "圖1. 各成分的作用方式與建議注射層次",
+  "zh_cn": "图1. 各成分的作用方式与建议注射层次",
+  "th": "ภาพที่ 1. กลไกและชั้นที่แนะนำให้ฉีดตามชนิดสาร"
+ },
+ " 성분별 작용 방식과 권고 주입 층. PN은 진피 내, PDLLA는 얕은 피하가 기본, PLLA는 얕은 주입을 피한다 ": {
+  "en": " Mechanism and recommended injection layer by ingredient. PN is intradermal, PDLLA is superficial subcutaneous by default, and superficial injection of PLLA is avoided ",
+  "ja": " 成分別の作用と推奨注入層。PNは真皮内、PDLLAは皮下浅層が基本、PLLAは浅い注入を避ける ",
+  "zh_tw": " 各成分的作用方式與建議注射層次。PN為真皮內，PDLLA以淺層皮下為基本，PLLA避免淺層注射 ",
+  "zh_cn": " 各成分的作用方式与建议注射层次。PN为真皮内，PDLLA以浅层皮下为基本，PLLA避免浅层注射 ",
+  "th": " กลไกและชั้นที่แนะนำให้ฉีดตามชนิดสาร PN ฉีดในชั้นหนังแท้ PDLLA ใช้ชั้นใต้ผิวหนังตื้นเป็นหลัก และ PLLA หลีกเลี่ยงการฉีดตื้น "
+ },
+ "주입 층과 재구성·희석: 권고가 갈리는 이유": {
+  "en": "Injection layer, reconstitution and dilution: why the recommendations diverge",
+  "ja": "注入層と再構成・希釈：推奨が分かれる理由",
+  "zh_tw": "注射層次與復溶・稀釋：建議為何不同",
+  "zh_cn": "注射层次与复溶・稀释：建议为何不同",
+  "th": "ชั้นที่ฉีด การผสมละลาย และการเจือจาง: ทำไมคำแนะนำจึงต่างกัน"
+ },
+ "PN 합의문은 진피 내 주입을 권하고, 미세 방울 또는 선형 역행 기법과 30~32G 13 mm 바늘을 제시한다 ": {
+  "en": "The PN consensus recommends intradermal injection and specifies microdroplet or linear retrograde technique with a 30–32G, 13 mm needle ",
+  "ja": "PNのコンセンサスは真皮内注入を推奨し、マイクロドロップレットまたは線状逆行の手技と30~32G・13 mmの針を示している ",
+  "zh_tw": "PN共識建議真皮內注射，並提出微滴或線性退針技術與30~32G、13 mm的針 ",
+  "zh_cn": "PN共识建议真皮内注射，并提出微滴或线性退针技术与30~32G、13 mm的针 ",
+  "th": "ฉันทามติของ PN แนะนำให้ฉีดในชั้นหนังแท้ ด้วยเทคนิคหยดเล็กหรือฉีดถอยเป็นเส้น และเข็ม 30~32G ยาว 13 mm "
+ },
+ ". 일반적인 얼굴 피부에는 40 mg/2 mL를 회당 2 mL, 민감하거나 얇은 부위에는 15 mg/2 mL를 쓰는 식으로 부위에 따라 농도를 나눈다 ": {
+  "en": ". Concentration is divided by area: 40 mg/2 mL at 2 mL per session for normal facial skin, and 15 mg/2 mL for sensitive or thin areas ",
+  "ja": "。一般的な顔の皮膚には40 mg/2 mLを毎回2 mL、敏感な部位や薄い部位には15 mg/2 mLを使うというように、部位によって濃度を分けている ",
+  "zh_tw": "。一般臉部皮膚每次使用40 mg/2 mL共2 mL，敏感或較薄的部位則使用15 mg/2 mL，依部位區分濃度 ",
+  "zh_cn": "。一般面部皮肤每次使用40 mg/2 mL共2 mL，敏感或较薄的部位则使用15 mg/2 mL，按部位区分浓度 ",
+  "th": " โดยแบ่งความเข้มข้นตามบริเวณ เช่น ผิวหน้าทั่วไปใช้ 40 mg/2 mL ครั้งละ 2 mL และบริเวณที่บอบบางหรือผิวบางใช้ 15 mg/2 mL "
+ },
+ "PDLLA 합의문은 바이알을 멸균 주사용수 7~8 mL로 재구성하고, 최종 부피를 얼굴 9~10 mL, 손 10~12 mL, 목·가슴 12~16 mL, 엉덩이·허벅지 16~20 mL로 부위에 따라 늘리도록 권한다 ": {
+  "en": "The PDLLA consensus recommends reconstituting the vial with 7–8 mL of sterile water for injection and increasing the final volume by area: 9–10 mL for the face, 10–12 mL for the hands, 12–16 mL for the neck and chest, and 16–20 mL for the buttocks and thighs ",
+  "ja": "PDLLAのコンセンサスは、バイアルを注射用滅菌水7~8 mLで再構成し、最終量を顔9~10 mL、手10~12 mL、首・胸12~16 mL、臀部・太もも16~20 mLと部位に応じて増やすよう推奨している ",
+  "zh_tw": "PDLLA共識建議以注射用滅菌水7~8 mL復溶，並依部位增加最終體積：臉部9~10 mL、手部10~12 mL、頸部・胸部12~16 mL、臀部・大腿16~20 mL ",
+  "zh_cn": "PDLLA共识建议以注射用灭菌水7~8 mL复溶，并按部位增加最终体积：面部9~10 mL、手部10~12 mL、颈部・胸部12~16 mL、臀部・大腿16~20 mL ",
+  "th": "ฉันทามติของ PDLLA แนะนำให้ผสมละลายขวดยาด้วยน้ำปราศจากเชื้อสำหรับฉีด 7~8 mL และเพิ่มปริมาตรสุดท้ายตามบริเวณ: ใบหน้า 9~10 mL มือ 10~12 mL คอ · หน้าอก 12~16 mL สะโพก · ต้นขา 16~20 mL "
+ },
+ ". 기본 층은 얕은 피하이고, SMAS 아래와 골막 가까운 층은 특정 적응증에만 쓴다 ": {
+  "en": ". The default layer is superficial subcutaneous, and the sub-SMAS and near-periosteal layers are reserved for specific indications ",
+  "ja": "。基本の層は皮下浅層で、SMAS下と骨膜に近い層は特定の適応にのみ用いる ",
+  "zh_tw": "。基本層次為淺層皮下，SMAS下與接近骨膜的層次僅用於特定適應症 ",
+  "zh_cn": "。基本层次为浅层皮下，SMAS下与接近骨膜的层次仅用于特定适应证 ",
+  "th": " ชั้นหลักคือใต้ผิวหนังระดับตื้น ส่วนชั้นใต้ SMAS และชั้นใกล้เยื่อหุ้มกระดูกใช้เฉพาะข้อบ่งชี้บางอย่าง "
+ },
+ ". 이 합의문에 대한 서신은 깊은 주입에는 9~10 mL 현탁액 대신 가장 진한 현탁액을 날카로운 바늘로 골막 위에 볼루스로 넣고, 진한 현탁액을 얕게 넣으면 분포가 고르지 않을 수 있다고 지적했다 ": {
+  "en": ". A letter on this consensus pointed out that for deep injection the thickest suspension, rather than the 9–10 mL suspension, should be placed as a supraperiosteal bolus with a sharp needle, and that placing a thick suspension superficially can lead to uneven distribution ",
+  "ja": "。このコンセンサスへのレターは、深い注入には9~10 mLの懸濁液ではなく最も濃い懸濁液を鋭針で骨膜上にボーラスで入れ、濃い懸濁液を浅く入れると分布が不均一になりうると指摘した ",
+  "zh_tw": "。針對此共識的投書指出，深層注射應以最濃的懸浮液而非9~10 mL懸浮液，用銳針於骨膜上團注；若將濃懸浮液注射於淺層，分布可能不均 ",
+  "zh_cn": "。针对此共识的来信指出，深层注射应以最浓的悬浮液而非9~10 mL悬浮液，用锐针于骨膜上团注；若将浓悬浮液注射于浅层，分布可能不均 ",
+  "th": " จดหมายที่ตอบฉันทามตินี้ชี้ว่า การฉีดลึกควรใช้สารแขวนลอยที่เข้มข้นที่สุดแทนสารแขวนลอย 9~10 mL โดยฉีดเป็นก้อนเหนือเยื่อหุ้มกระดูกด้วยเข็มปลายแหลม และหากฉีดสารแขวนลอยเข้มข้นในชั้นตื้น การกระจายอาจไม่สม่ำเสมอ "
+ },
+ ". 서신 저자들이 제조사의 의학 책임자라는 점은 함께 고려해야 한다 ": {
+  "en": ". It should be kept in mind that the authors of the letter are medical directors of the manufacturer ",
+  "ja": "。レターの著者が製造元のメディカルディレクターである点も併せて考慮すべきである ",
+  "zh_tw": "。也應一併考量投書作者為製造商醫學負責人這一點 ",
+  "zh_cn": "。也应一并考虑来信作者为制造商医学负责人这一点 ",
+  "th": " ควรคำนึงด้วยว่าผู้เขียนจดหมายเป็นผู้อำนวยการด้านการแพทย์ของบริษัทผู้ผลิต "
+ },
+ "PLLA 미국 라벨에는 5 mL 재구성과 8 mL(2% 리도카인 1 mL 추가) 재구성이 기술되어 있고, 대조 연구는 깊은 진피에 격자 패턴으로, 8 mL 군은 진피 아래·피하 또는 골막 위에 주입했다 ": {
+  "en": "The US PLLA label describes reconstitution with 5 mL and with 8 mL (plus 1 mL of 2% lidocaine); in the controlled study injections were placed in the deep dermis in a cross-hatch pattern, and in the 8 mL group in the subdermal, subcutaneous or supraperiosteal plane ",
+  "ja": "PLLAの米国ラベルには5 mLでの再構成と8 mL（2%リドカイン1 mL追加）での再構成が記載されており、対照研究では深い真皮に格子状に、8 mL群では真皮下・皮下または骨膜上に注入した ",
+  "zh_tw": "PLLA美國仿單記載以5 mL復溶及以8 mL（另加2%利多卡因1 mL）復溶；對照研究以交叉網格方式注射於深層真皮，8 mL組則注射於真皮下・皮下或骨膜上 ",
+  "zh_cn": "PLLA美国说明书记载以5 mL复溶及以8 mL（另加2%利多卡因1 mL）复溶；对照研究以交叉网格方式注射于深层真皮，8 mL组则注射于真皮下・皮下或骨膜上 ",
+  "th": "ฉลากของ PLLA ในสหรัฐฯ ระบุการผสมละลายด้วย 5 mL และ 8 mL (เติมลิโดเคน 2% อีก 1 mL) งานวิจัยแบบมีกลุ่มควบคุมฉีดในหนังแท้ชั้นลึกเป็นตาราง ส่วนกลุ่ม 8 mL ฉีดใต้หนังแท้ ใต้ผิวหนัง หรือเหนือเยื่อหุ้มกระดูก "
+ },
+ ". 라벨은 얕은 주입이 결절·구진 같은 국소 이상반응 증가와 관련될 수 있으므로 피하라고 적는다 ": {
+  "en": ". The label advises avoiding superficial injection because it may be associated with more local adverse events such as nodules and papules ",
+  "ja": "。ラベルは、浅い注入は結節・丘疹のような局所有害事象の増加と関連しうるため避けるよう記載している ",
+  "zh_tw": "。仿單寫明淺層注射可能與結節・丘疹等局部不良反應增加有關，因此應避免 ",
+  "zh_cn": "。说明书写明浅层注射可能与结节・丘疹等局部不良反应增加有关，因此应避免 ",
+  "th": " ฉลากระบุให้หลีกเลี่ยงการฉีดตื้น เพราะอาจสัมพันธ์กับอาการไม่พึงประสงค์เฉพาะที่ที่เพิ่มขึ้น เช่น ก้อนและตุ่มนูน "
+ },
+ ". 미국 다기관 차트 리뷰에서는 얼굴에 최종 8~10 mL로 쓴 1,002명, 4,483회 시술에서 결절이 4명(0.4%)이었고 이상반응은 3.6%로 모두 경미했다 ": {
+  "en": ". In a US multicentre chart review of 1,002 patients and 4,483 facial treatments at a final volume of 8–10 mL, nodules occurred in 4 patients (0.4%), and adverse events (3.6%) were all mild ",
+  "ja": "。米国の多施設カルテレビューでは、顔に最終8~10 mLで用いた1,002人・4,483回の施術で結節は4人（0.4%）、有害事象は3.6%ですべて軽微だった ",
+  "zh_tw": "。美國多中心病歷回顧中，臉部以最終8~10 mL施打的1,002人、4,483次療程，結節為4人（0.4%），不良反應3.6%且皆輕微 ",
+  "zh_cn": "。美国多中心病历回顾中，面部以最终8~10 mL注射的1,002人、4,483次疗程，结节为4人（0.4%），不良反应3.6%且均轻微 ",
+  "th": " ในการทบทวนเวชระเบียนหลายสถาบันในสหรัฐฯ ที่ใช้ปริมาตรสุดท้าย 8~10 mL บนใบหน้า ผู้ป่วย 1,002 ราย 4,483 ครั้ง พบก้อน 4 ราย (0.4%) และอาการไม่พึงประสงค์ 3.6% ซึ่งทั้งหมดไม่รุนแรง "
+ },
+ "정리하면 PN은 진피 자체의 수화가 목표여서 진피 내에 얇게 두는 방향이고 ": {
+  "en": "In short, PN aims to hydrate the dermis itself and so is placed thinly within the dermis ",
+  "ja": "まとめると、PNは真皮そのものの水分保持が目的なので真皮内に薄く置く方向であり ",
+  "zh_tw": "總結來說，PN以真皮本身的保濕為目標，因此方向是薄薄地置於真皮內 ",
+  "zh_cn": "总结来说，PN以真皮本身的保湿为目标，因此方向是薄薄地置于真皮内 ",
+  "th": "สรุปได้ว่า PN มุ่งให้ความชุ่มชื้นแก่หนังแท้โดยตรง จึงวางบาง ๆ ในชั้นหนังแท้ "
+ },
+ ", 콜라겐 자극제는 충분히 희석해 더 깊은 층에 넓게 펴는 방향으로 권고가 짜여 있다 ": {
+  "en": ", whereas the recommendations for collagen stimulators are built around diluting them sufficiently and spreading them widely in deeper layers ",
+  "ja": "、コラーゲン刺激剤は十分に希釈してより深い層に広く広げる方向で推奨が組まれている ",
+  "zh_tw": "；膠原蛋白刺激劑的建議則是充分稀釋後在較深層次廣泛鋪開 ",
+  "zh_cn": "；胶原蛋白刺激剂的建议则是充分稀释后在较深层次广泛铺开 ",
+  "th": " ส่วนคำแนะนำของสารกระตุ้นคอลลาเจนวางไว้ที่การเจือจางให้เพียงพอแล้วกระจายให้กว้างในชั้นที่ลึกกว่า "
+ },
+ ". 같은 PDLLA라도 얕고 넓게 쓸 때와 깊게 볼륨을 만들 때 현탁액 농도를 달리해야 한다는 점이 문헌에서 드러난다 ": {
+  "en": ". The literature also shows that even with PDLLA the suspension concentration needs to differ between broad superficial use and deep volumising ",
+  "ja": "。同じPDLLAでも、浅く広く使う場合と深くボリュームをつくる場合とで懸濁液の濃度を変えるべきことが文献から読み取れる ",
+  "zh_tw": "。文獻也顯示，即使同為PDLLA，淺而廣地使用與深層塑造體積時，懸浮液濃度也應不同 ",
+  "zh_cn": "。文献也显示，即使同为PDLLA，浅而广地使用与深层塑造体积时，悬浮液浓度也应不同 ",
+  "th": " วรรณกรรมยังแสดงว่า แม้เป็น PDLLA เหมือนกัน ความเข้มข้นของสารแขวนลอยควรต่างกันระหว่างการใช้ตื้นและกว้างกับการเติมปริมาตรในชั้นลึก "
+ },
+ "시술 간격: 2주와 한 달로 갈리는 이유": {
+  "en": "Session intervals: why they split into 2 weeks and a month",
+  "ja": "施術間隔：2週とひと月に分かれる理由",
+  "zh_tw": "療程間隔：為何分為2週與一個月",
+  "zh_cn": "疗程间隔：为何分为2周与一个月",
+  "th": "ระยะห่างระหว่างครั้ง: ทำไมจึงแบ่งเป็น 2 สัปดาห์กับหนึ่งเดือน"
+ },
+ "PN 합의문은 얼굴 기준 14일 또는 21일 간격으로 3~4회를 권한다 ": {
+  "en": "For the face, the PN consensus recommends 3–4 sessions at 14- or 21-day intervals ",
+  "ja": "PNのコンセンサスは顔について14日または21日間隔で3~4回を推奨する ",
+  "zh_tw": "PN共識建議臉部以14天或21天間隔進行3~4次 ",
+  "zh_cn": "PN共识建议面部以14天或21天间隔进行3~4次 ",
+  "th": "ฉันทามติของ PN แนะนำสำหรับใบหน้า 3~4 ครั้ง ห่างกัน 14 วันหรือ 21 วัน "
+ },
+ ". 체계적 문헌고찰에 포함된 9개 연구(219명)도 대부분 2~4주 간격으로 3~4회를 시행했다 ": {
+  "en": ". Most of the 9 studies (219 patients) in the systematic review also used 3–4 sessions at 2–4-week intervals ",
+  "ja": "。システマティックレビューに含まれた9件の研究（219人）も、大半が2~4週間隔で3~4回行っていた ",
+  "zh_tw": "。系統性回顧納入的9項研究（219人）也大多以2~4週間隔進行3~4次 ",
+  "zh_cn": "。系统评价纳入的9项研究（219人）也大多以2~4周间隔进行3~4次 ",
+  "th": " งานวิจัย 9 ชิ้น (219 คน) ในการทบทวนอย่างเป็นระบบก็ส่วนใหญ่ทำ 3~4 ครั้ง ห่างกัน 2~4 สัปดาห์ "
+ },
+ ". PDLLA 합의문은 회차 사이 최소 30일, 마지막 회차는 직전 회차로부터 최소 90일 뒤를 권하며, 최종 평가는 마지막 시술 2~6개월 뒤, 유지 시술은 24개월마다로 제시한다 ": {
+  "en": ". The PDLLA consensus recommends at least 30 days between sessions, with the last session at least 90 days after the one before; it puts the final assessment at 2–6 months after the last treatment and maintenance every 24 months ",
+  "ja": "。PDLLAのコンセンサスは回と回の間を最低30日、最終回は直前の回から最低90日後とし、最終評価は最終施術の2~6か月後、維持施術は24か月ごととしている ",
+  "zh_tw": "。PDLLA共識建議每次療程至少間隔30天，最後一次至少在前一次的90天後；最終評估於最後療程後2~6個月，維持療程則每24個月一次 ",
+  "zh_cn": "。PDLLA共识建议每次疗程至少间隔30天，最后一次至少在前一次的90天后；最终评估于最后疗程后2~6个月，维持疗程则每24个月一次 ",
+  "th": " ฉันทามติของ PDLLA แนะนำให้เว้นระหว่างครั้งอย่างน้อย 30 วัน ครั้งสุดท้ายห่างจากครั้งก่อนอย่างน้อย 90 วัน ประเมินผลสุดท้ายที่ 2~6 เดือนหลังทำครั้งสุดท้าย และทำซ้ำเพื่อคงผลทุก 24 เดือน "
+ },
+ ". PLLA 라벨의 연구들은 3주 또는 4주 간격, 최대 4회로 진행되었다 ": {
+  "en": ". The studies in the PLLA label were run at 3- or 4-week intervals for up to 4 sessions ",
+  "ja": "。PLLAラベルの研究は3週または4週間隔、最大4回で行われた ",
+  "zh_tw": "。PLLA仿單中的研究以3週或4週間隔、最多4次進行 ",
+  "zh_cn": "。PLLA说明书中的研究以3周或4周间隔、最多4次进行 ",
+  "th": " งานวิจัยในฉลากของ PLLA ทำห่างกัน 3 หรือ 4 สัปดาห์ สูงสุด 4 ครั้ง "
+ },
+ "콜라겐 자극제의 간격이 길게 잡히는 것은 콜라겐 증가가 수개월에 걸쳐 관찰된다는 보고 ": {
+  "en": "The longer intervals for collagen stimulators can be read alongside reports that the collagen increase is seen over several months ",
+  "ja": "コラーゲン刺激剤の間隔が長めに取られるのは、コラーゲンの増加が数か月にわたって観察されるという報告 ",
+  "zh_tw": "膠原蛋白刺激劑的間隔較長，可與膠原蛋白增加需數個月才觀察到的報告 ",
+  "zh_cn": "胶原蛋白刺激剂的间隔较长，可与胶原蛋白增加需数个月才观察到的报告 ",
+  "th": "การที่สารกระตุ้นคอลลาเจนเว้นระยะนานกว่า อาจอ่านคู่กับรายงานที่ว่าคอลลาเจนเพิ่มขึ้นในช่วงหลายเดือน "
+ },
+ "와 함께 읽을 수 있다. 다만 간격 자체를 서로 비교한 연구는 찾지 못했다.": {
+  "en": ". However, we found no study comparing intervals with each other.",
+  "ja": "と併せて読むことができる。ただし間隔そのものを比較した研究は見つからなかった。",
+  "zh_tw": "一併解讀。不過並未找到直接比較間隔本身的研究。",
+  "zh_cn": "一并解读。不过并未找到直接比较间隔本身的研究。",
+  "th": " อย่างไรก็ตาม ไม่พบงานวิจัยที่เปรียบเทียบระยะห่างโดยตรง"
+ },
+ "성분별 권고 시술 간격": {
+  "en": "Recommended session interval by ingredient",
+  "ja": "成分別の推奨施術間隔",
+  "zh_tw": "各成分建議的療程間隔",
+  "zh_cn": "各成分建议的疗程间隔",
+  "th": "ระยะห่างระหว่างครั้งที่แนะนำตามชนิดสาร"
+ },
+ "회차 간격": {
+  "en": "Interval between sessions",
+  "ja": "回と回の間隔",
+  "zh_tw": "療程間隔",
+  "zh_cn": "疗程间隔",
+  "th": "ระยะห่างระหว่างครั้ง"
+ },
+ "횟수·평가·유지": {
+  "en": "Number · assessment · maintenance",
+  "ja": "回数・評価・維持",
+  "zh_tw": "次數・評估・維持",
+  "zh_cn": "次数・评估・维持",
+  "th": "จำนวนครั้ง · การประเมิน · การคงผล"
+ },
+ "14일 또는 21일 [2]": {
+  "en": "14 or 21 days [2]",
+  "ja": "14日または21日 [2]",
+  "zh_tw": "14天或21天 [2]",
+  "zh_cn": "14天或21天 [2]",
+  "th": "14 วันหรือ 21 วัน [2]"
+ },
+ "연구 대부분 2~4주 [3]": {
+  "en": "Most studies 2–4 weeks [3]",
+  "ja": "研究の大半は2~4週 [3]",
+  "zh_tw": "多數研究為2~4週 [3]",
+  "zh_cn": "多数研究为2~4周 [3]",
+  "th": "งานวิจัยส่วนใหญ่ 2~4 สัปดาห์ [3]"
+ },
+ "3~4회 [2][3]": {
+  "en": "3–4 sessions [2][3]",
+  "ja": "3~4回 [2][3]",
+  "zh_tw": "3~4次 [2][3]",
+  "zh_cn": "3~4次 [2][3]",
+  "th": "3~4 ครั้ง [2][3]"
+ },
+ "최소 30일": {
+  "en": "At least 30 days",
+  "ja": "最低30日",
+  "zh_tw": "至少30天",
+  "zh_cn": "至少30天",
+  "th": "อย่างน้อย 30 วัน"
+ },
+ "마지막 회차는 직전에서 90일 이상 [5]": {
+  "en": "Last session ≥90 days after the previous [5]",
+  "ja": "最終回は直前から90日以上 [5]",
+  "zh_tw": "最後一次距前次90天以上 [5]",
+  "zh_cn": "最后一次距前次90天以上 [5]",
+  "th": "ครั้งสุดท้ายห่างจากครั้งก่อน 90 วันขึ้นไป [5]"
+ },
+ "평가: 마지막 시술 2~6개월 뒤": {
+  "en": "Assessment: 2–6 months after the last session",
+  "ja": "評価：最終施術の2~6か月後",
+  "zh_tw": "評估：最後療程後2~6個月",
+  "zh_cn": "评估：最后疗程后2~6个月",
+  "th": "ประเมินผล: 2~6 เดือนหลังครั้งสุดท้าย"
+ },
+ "유지: 24개월마다 [5]": {
+  "en": "Maintenance: every 24 months [5]",
+  "ja": "維持：24か月ごと [5]",
+  "zh_tw": "維持：每24個月 [5]",
+  "zh_cn": "维持：每24个月 [5]",
+  "th": "คงผล: ทุก 24 เดือน [5]"
+ },
+ "3주 또는 4주 (라벨 연구) [8]": {
+  "en": "3 or 4 weeks (label studies) [8]",
+  "ja": "3週または4週（ラベル研究）[8]",
+  "zh_tw": "3週或4週（仿單研究）[8]",
+  "zh_cn": "3周或4周（说明书研究）[8]",
+  "th": "3 หรือ 4 สัปดาห์ (งานวิจัยตามฉลาก) [8]"
+ },
+ "최대 4회 [8]": {
+  "en": "Up to 4 sessions [8]",
+  "ja": "最大4回 [8]",
+  "zh_tw": "最多4次 [8]",
+  "zh_cn": "最多4次 [8]",
+  "th": "สูงสุด 4 ครั้ง [8]"
+ },
+ "간격끼리 직접 비교한 연구는 없음. 합의문·라벨 기준.": {
+  "en": "No study compares intervals directly. Based on consensus statements and labels.",
+  "ja": "間隔同士を直接比較した研究はない。コンセンサス・ラベルに基づく。",
+  "zh_tw": "沒有直接比較間隔的研究。依據共識與仿單。",
+  "zh_cn": "没有直接比较间隔的研究。依据共识与说明书。",
+  "th": "ไม่มีงานวิจัยที่เปรียบเทียบระยะห่างโดยตรง อ้างอิงฉันทามติและฉลาก"
+ },
+ "그림 2. 성분별 권고 시술 간격": {
+  "en": "Figure 2. Recommended session interval by ingredient",
+  "ja": "図2. 成分別の推奨施術間隔",
+  "zh_tw": "圖2. 各成分建議的療程間隔",
+  "zh_cn": "图2. 各成分建议的疗程间隔",
+  "th": "ภาพที่ 2. ระยะห่างระหว่างครั้งที่แนะนำตามชนิดสาร"
+ },
+ " 성분별 권고 시술 간격과 횟수 ": {
+  "en": " Recommended session interval and number of sessions by ingredient ",
+  "ja": " 成分別の推奨施術間隔と回数 ",
+  "zh_tw": " 各成分建議的療程間隔與次數 ",
+  "zh_cn": " 各成分建议的疗程间隔与次数 ",
+  "th": " ระยะห่างและจำนวนครั้งที่แนะนำตามชนิดสาร "
+ },
+ "결절을 줄이는 설정": {
+  "en": "Settings that reduce nodules",
+  "ja": "結節を減らす設定",
+  "zh_tw": "減少結節的設定",
+  "zh_cn": "减少结节的设置",
+  "th": "การตั้งค่าที่ช่วยลดก้อน (nodule)"
+ },
+ "PDLLA 합의문은 결절의 주된 원인을 부적절한 주입 기법, 특히 움직임이 많은 얼굴 근육 부위의 주입으로 보고, 술자 교육, 환자 선별, 정확한 재구성·주입 프로토콜을 권한다 ": {
+  "en": "The PDLLA consensus attributes nodules mainly to improper injection technique, particularly injection into areas of highly mobile facial muscles, and recommends injector training, patient selection and correct reconstitution and injection protocols ",
+  "ja": "PDLLAのコンセンサスは結節の主な原因を不適切な注入手技、とくに動きの多い顔面筋の部位への注入とみなし、施術者の教育、患者の選別、正確な再構成・注入プロトコルを推奨している ",
+  "zh_tw": "PDLLA共識認為結節的主要原因是不當的注射技術，尤其是注射於臉部肌肉活動較多的部位，並建議施術者訓練、病人篩選，以及正確的復溶・注射流程 ",
+  "zh_cn": "PDLLA共识认为结节的主要原因是不当的注射技术，尤其是注射于面部肌肉活动较多的部位，并建议施术者培训、患者筛选，以及正确的复溶・注射流程 ",
+  "th": "ฉันทามติของ PDLLA มองว่าสาเหตุหลักของก้อนคือเทคนิคการฉีดที่ไม่เหมาะสม โดยเฉพาะการฉีดในบริเวณที่กล้ามเนื้อใบหน้าเคลื่อนไหวมาก และแนะนำการฝึกผู้ฉีด การคัดเลือกผู้ป่วย และขั้นตอนการผสมละลายและการฉีดที่ถูกต้อง "
+ },
+ ". 시술 후 3~5일 마사지는 필수는 아니지만 고른 분포를 위해 권한다 ": {
+  "en": ". Massage for 3–5 days after treatment is not essential but is recommended for even distribution ",
+  "ja": "。施術後3~5日のマッサージは必須ではないが、均一な分布のために推奨される ",
+  "zh_tw": "。療程後3~5天的按摩並非必要，但為了均勻分布而建議進行 ",
+  "zh_cn": "。疗程后3~5天的按摩并非必须，但为了均匀分布而建议进行 ",
+  "th": " การนวด 3~5 วันหลังทำไม่ใช่สิ่งจำเป็น แต่แนะนำเพื่อให้กระจายตัวสม่ำเสมอ "
+ },
+ ". 서신은 지점당 용량을 약 0.2 mL로 잡고 덮는 연부조직 두께에 따라 조절하라고 제안한다 ": {
+  "en": ". The letter suggests about 0.2 mL per injection point, adjusted to the thickness of the overlying soft tissue ",
+  "ja": "。レターは注入点あたりの量を約0.2 mLとし、覆う軟部組織の厚さに応じて調整するよう提案している ",
+  "zh_tw": "。投書建議每個注射點約0.2 mL，並依覆蓋軟組織的厚度調整 ",
+  "zh_cn": "。来信建议每个注射点约0.2 mL，并按覆盖软组织的厚度调整 ",
+  "th": " จดหมายเสนอให้ใช้ประมาณ 0.2 mL ต่อจุด และปรับตามความหนาของเนื้อเยื่ออ่อนที่ปกคลุม "
+ },
+ "PLLA에서는 라벨이 얕은 주입을 피하라고 하고 ": {
+  "en": "For PLLA, the label advises avoiding superficial injection ",
+  "ja": "PLLAでは、ラベルが浅い注入を避けるよう求めており ",
+  "zh_tw": "PLLA方面，仿單要求避免淺層注射 ",
+  "zh_cn": "PLLA方面，说明书要求避免浅层注射 ",
+  "th": "สำหรับ PLLA ฉลากระบุให้หลีกเลี่ยงการฉีดตื้น "
+ },
+ ", 사례 보고는 시술 후 마사지 부족에 따른 입자 뭉침과 잘못된 주입 깊이를 늦은 육아종의 원인으로 든다 ": {
+  "en": ", and a case report cites particle clumping from inadequate post-treatment massage and incorrect injection depth as causes of late granulomas ",
+  "ja": "、症例報告は施術後のマッサージ不足による粒子の凝集と誤った注入深度を遅発性肉芽腫の原因に挙げている ",
+  "zh_tw": "，病例報告則將療程後按摩不足導致的顆粒聚集與錯誤的注射深度列為遲發性肉芽腫的原因 ",
+  "zh_cn": "，病例报告则将疗程后按摩不足导致的颗粒聚集与错误的注射深度列为迟发性肉芽肿的原因 ",
+  "th": " และรายงานผู้ป่วยระบุว่าการจับตัวของอนุภาคจากการนวดหลังทำไม่เพียงพอ และความลึกในการฉีดที่ไม่ถูกต้อง เป็นสาเหตุของแกรนูโลมาที่เกิดช้า "
+ },
+ ". 늦은 반응은 대개 6~60개월 사이에 보고되고 팔자 주름, 미간, 입술처럼 움직임이 많은 부위에 많다 ": {
+  "en": ". Late reactions are usually reported between 6 and 60 months and are more common in highly mobile areas such as the nasolabial folds, glabella and lips ",
+  "ja": "。遅発性反応はおおむね6~60か月の間に報告され、ほうれい線、眉間、唇のように動きの多い部位に多い ",
+  "zh_tw": "。遲發性反應大多在6~60個月之間被報告，且多見於法令紋、眉間、嘴唇等活動較多的部位 ",
+  "zh_cn": "。迟发性反应大多在6~60个月之间被报告，且多见于法令纹、眉间、嘴唇等活动较多的部位 ",
+  "th": " ปฏิกิริยาที่เกิดช้ามักรายงานในช่วง 6~60 เดือน และพบมากในบริเวณที่เคลื่อนไหวมาก เช่น ร่องแก้ม หว่างคิ้ว และริมฝีปาก "
+ },
+ ". 이 사례는 마지막 주입 약 70개월 뒤 관자놀이에 결절이 생겼고, 조직학적으로 주입 층은 피하로 적절했다 ": {
+  "en": ". In this case a nodule appeared in the temple about 70 months after the last injection, and histology showed the injection layer was appropriately subcutaneous ",
+  "ja": "。この症例では最終注入の約70か月後にこめかみに結節が生じ、組織学的には注入層は皮下で適切だった ",
+  "zh_tw": "。此病例在最後一次注射約70個月後於太陽穴出現結節，組織學上注射層次為皮下，屬適當 ",
+  "zh_cn": "。此病例在最后一次注射约70个月后于太阳穴出现结节，组织学上注射层次为皮下，属适当 ",
+  "th": " ในรายนี้เกิดก้อนที่ขมับประมาณ 70 เดือนหลังการฉีดครั้งสุดท้าย และผลทางพยาธิวิทยาพบว่าฉีดในชั้นใต้ผิวหนังอย่างเหมาะสม "
+ },
+ ". 설정을 맞춰도 늦은 결절 가능성이 남는다는 뜻이며, 보고 저자들도 환자에게 늦은 합병증 가능성을 알리도록 권한다 ": {
+  "en": ". This means the possibility of late nodules remains even with the right settings, and the authors of the report also recommend informing patients about the possibility of late complications ",
+  "ja": "。設定を合わせても遅発性結節の可能性は残るということであり、報告の著者らも患者に遅発性合併症の可能性を伝えるよう勧めている ",
+  "zh_tw": "。這表示即使設定正確，仍有遲發性結節的可能，報告作者也建議告知病人遲發性併發症的可能性 ",
+  "zh_cn": "。这表示即使设置正确，仍有迟发性结节的可能，报告作者也建议告知患者迟发性并发症的可能性 ",
+  "th": " หมายความว่าแม้ตั้งค่าถูกต้อง ก็ยังมีโอกาสเกิดก้อนช้าได้ และผู้เขียนรายงานก็แนะนำให้แจ้งผู้ป่วยถึงโอกาสเกิดภาวะแทรกซ้อนที่เกิดช้า "
+ },
+ "PN은 체계적 문헌고찰에서 중대한 이상반응 보고가 없었고, 통증·부기·가려움·홍반·멍 같은 가벼운 반응이 대부분이었다 ": {
+  "en": "In the systematic review, no serious adverse events were reported for PN, and most reactions were mild, such as pain, swelling, itching, erythema and bruising ",
+  "ja": "システマティックレビューではPNに重大な有害事象の報告はなく、痛み・腫れ・かゆみ・紅斑・内出血のような軽い反応が大半だった ",
+  "zh_tw": "系統性回顧中，PN沒有嚴重不良反應的報告，大多為疼痛・腫脹・搔癢・紅斑・瘀青等輕微反應 ",
+  "zh_cn": "系统评价中，PN没有严重不良反应的报告，大多为疼痛・肿胀・瘙痒・红斑・瘀青等轻微反应 ",
+  "th": "ในการทบทวนอย่างเป็นระบบ ไม่มีรายงานอาการไม่พึงประสงค์ร้ายแรงของ PN และส่วนใหญ่เป็นปฏิกิริยาเล็กน้อย เช่น ปวด บวม คัน ผื่นแดง และรอยช้ำ "
+ },
+ ". PN의 결절·육아종을 따로 다룬 보고는 이번에 찾지 못했다.": {
+  "en": ". We did not find any report dealing specifically with nodules or granulomas from PN this time.",
+  "ja": "。PNの結節・肉芽腫を個別に扱った報告は今回見つからなかった。",
+  "zh_tw": "。此次未找到專門探討PN結節・肉芽腫的報告。",
+  "zh_cn": "。此次未找到专门探讨PN结节・肉芽肿的报告。",
+  "th": " ครั้งนี้ไม่พบรายงานที่ศึกษาก้อนหรือแกรนูโลมาจาก PN โดยเฉพาะ"
+ },
+ "결절을 줄이는 설정 순서 (콜라겐 자극제)": {
+  "en": "Settings that reduce nodules, in order (collagen stimulators)",
+  "ja": "結節を減らす設定の順序（コラーゲン刺激剤）",
+  "zh_tw": "減少結節的設定順序（膠原蛋白刺激劑）",
+  "zh_cn": "减少结节的设置顺序（胶原蛋白刺激剂）",
+  "th": "ลำดับการตั้งค่าที่ช่วยลดก้อน (สารกระตุ้นคอลลาเจน)"
+ },
+ "재구성·희석": {
+  "en": "Reconstitution · dilution",
+  "ja": "再構成・希釈",
+  "zh_tw": "復溶・稀釋",
+  "zh_cn": "复溶・稀释",
+  "th": "การผสมละลาย · การเจือจาง"
+ },
+ "주입 층": {
+  "en": "Injection layer",
+  "ja": "注入層",
+  "zh_tw": "注射層次",
+  "zh_cn": "注射层次",
+  "th": "ชั้นที่ฉีด"
+ },
+ "지점당 용량": {
+  "en": "Volume per point",
+  "ja": "注入点あたりの量",
+  "zh_tw": "每點注射量",
+  "zh_cn": "每点注射量",
+  "th": "ปริมาณต่อจุด"
+ },
+ "분산": {
+  "en": "Dispersion",
+  "ja": "分散",
+  "zh_tw": "分散",
+  "zh_cn": "分散",
+  "th": "การกระจายตัว"
+ },
+ "추적·설명": {
+  "en": "Follow-up · explanation",
+  "ja": "経過観察・説明",
+  "zh_tw": "追蹤・說明",
+  "zh_cn": "随访・说明",
+  "th": "ติดตาม · อธิบาย"
+ },
+ "부위에 맞는 최종 부피: PDLLA 얼굴 9~10 mL [5], PLLA 얼굴 8~10 mL [9]": {
+  "en": "Final volume suited to the area: PDLLA face 9–10 mL [5], PLLA face 8–10 mL [9]",
+  "ja": "部位に合った最終量：PDLLA 顔9~10 mL [5]、PLLA 顔8~10 mL [9]",
+  "zh_tw": "依部位決定最終體積：PDLLA臉部9~10 mL [5]、PLLA臉部8~10 mL [9]",
+  "zh_cn": "按部位确定最终体积：PDLLA面部9~10 mL [5]、PLLA面部8~10 mL [9]",
+  "th": "ปริมาตรสุดท้ายตามบริเวณ: PDLLA ใบหน้า 9~10 mL [5], PLLA ใบหน้า 8~10 mL [9]"
+ },
+ "얕은 주입은 피하고, 진한 현탁액은 깊게 둔다 [6][8]": {
+  "en": "Avoid superficial injection; place thick suspensions deep [6][8]",
+  "ja": "浅い注入は避け、濃い懸濁液は深く置く [6][8]",
+  "zh_tw": "避免淺層注射，濃懸浮液置於深層 [6][8]",
+  "zh_cn": "避免浅层注射，浓悬浮液置于深层 [6][8]",
+  "th": "หลีกเลี่ยงการฉีดตื้น และวางสารแขวนลอยเข้มข้นในชั้นลึก [6][8]"
+ },
+ "약 0.2 mL를 기준으로 연부조직 두께에 따라 조절 [6]": {
+  "en": "About 0.2 mL as a baseline, adjusted to soft-tissue thickness [6]",
+  "ja": "約0.2 mLを基準に軟部組織の厚さで調整 [6]",
+  "zh_tw": "以約0.2 mL為基準，依軟組織厚度調整 [6]",
+  "zh_cn": "以约0.2 mL为基准，按软组织厚度调整 [6]",
+  "th": "ใช้ประมาณ 0.2 mL เป็นเกณฑ์ แล้วปรับตามความหนาของเนื้อเยื่ออ่อน [6]"
+ },
+ "시술 후 마사지 (PDLLA 3~5일 권장) [5][10]": {
+  "en": "Post-treatment massage (PDLLA: 3–5 days recommended) [5][10]",
+  "ja": "施術後のマッサージ（PDLLAは3~5日推奨）[5][10]",
+  "zh_tw": "療程後按摩（PDLLA建議3~5天）[5][10]",
+  "zh_cn": "疗程后按摩（PDLLA建议3~5天）[5][10]",
+  "th": "นวดหลังทำ (PDLLA แนะนำ 3~5 วัน) [5][10]"
+ },
+ "움직임 많은 부위 주의, 수개월~수년 뒤 늦은 결절 가능성 설명 [10]": {
+  "en": "Caution in mobile areas; explain the possibility of late nodules months to years later [10]",
+  "ja": "動きの多い部位に注意、数か月~数年後の遅発性結節の可能性を説明 [10]",
+  "zh_tw": "注意活動較多的部位，說明數個月~數年後遲發性結節的可能 [10]",
+  "zh_cn": "注意活动较多的部位，说明数个月~数年后迟发性结节的可能 [10]",
+  "th": "ระวังบริเวณที่เคลื่อนไหวมาก และอธิบายโอกาสเกิดก้อนช้าในหลายเดือนถึงหลายปี [10]"
+ },
+ "그림 3. 결절을 줄이는 설정 순서": {
+  "en": "Figure 3. Settings that reduce nodules, in order",
+  "ja": "図3. 結節を減らす設定の順序",
+  "zh_tw": "圖3. 減少結節的設定順序",
+  "zh_cn": "图3. 减少结节的设置顺序",
+  "th": "ภาพที่ 3. ลำดับการตั้งค่าที่ช่วยลดก้อน"
+ },
+ " 콜라겐 자극제에서 결절을 줄이는 설정 순서 ": {
+  "en": " Settings that reduce nodules with collagen stimulators, in order ",
+  "ja": " コラーゲン刺激剤で結節を減らす設定の順序 ",
+  "zh_tw": " 使用膠原蛋白刺激劑時減少結節的設定順序 ",
+  "zh_cn": " 使用胶原蛋白刺激剂时减少结节的设置顺序 ",
+  "th": " ลำดับการตั้งค่าที่ช่วยลดก้อนเมื่อใช้สารกระตุ้นคอลลาเจน "
+ },
+ "제품 이름보다 성분과 목표 층을 먼저 정한다. 진피 수화가 목표라면 PN의 진피 내 주입 권고를 ": {
+  "en": "Decide on the ingredient and target layer before the product name. If dermal hydration is the goal, follow the PN recommendation for intradermal injection ",
+  "ja": "製品名より先に成分と目標の層を決める。真皮の水分保持が目的ならPNの真皮内注入の推奨に ",
+  "zh_tw": "先決定成分與目標層次，而不是產品名稱。若目標是真皮保濕，遵循PN真皮內注射的建議 ",
+  "zh_cn": "先确定成分与目标层次，而不是产品名称。若目标是真皮保湿，遵循PN真皮内注射的建议 ",
+  "th": "กำหนดสารและชั้นเป้าหมายก่อนชื่อผลิตภัณฑ์ หากเป้าหมายคือความชุ่มชื้นของหนังแท้ ให้ทำตามคำแนะนำของ PN ที่ฉีดในชั้นหนังแท้ "
+ },
+ ", 콜라겐 자극이 목표라면 PDLLA·PLLA의 희석·층 권고를 따른다 ": {
+  "en": ", and if collagen stimulation is the goal, follow the dilution and layer recommendations for PDLLA and PLLA ",
+  "ja": "、コラーゲン刺激が目的ならPDLLA・PLLAの希釈・層の推奨に従う ",
+  "zh_tw": "；若目標是膠原蛋白刺激，則遵循PDLLA・PLLA的稀釋與層次建議 ",
+  "zh_cn": "；若目标是胶原蛋白刺激，则遵循PDLLA・PLLA的稀释与层次建议 ",
+  "th": " และหากเป้าหมายคือกระตุ้นคอลลาเจน ให้ทำตามคำแนะนำเรื่องการเจือจางและชั้นของ PDLLA · PLLA "
+ },
+ "콜라겐 자극제는 얕고 넓게 쓸 때는 묽게, 깊게 볼륨을 만들 때는 진하게라는 구분을 섞지 않는다. 진한 현탁액을 얕게 두면 분포가 고르지 않을 수 있다 ": {
+  "en": "For collagen stimulators, do not mix up the distinction between thinner for broad superficial use and thicker for deep volumising. A thick suspension placed superficially may distribute unevenly ",
+  "ja": "コラーゲン刺激剤は、浅く広く使うときは薄く、深くボリュームをつくるときは濃くという区別を混ぜない。濃い懸濁液を浅く置くと分布が不均一になりうる ",
+  "zh_tw": "膠原蛋白刺激劑不要混淆「淺而廣時稀、深層塑形時濃」的區分。濃懸浮液置於淺層可能分布不均 ",
+  "zh_cn": "胶原蛋白刺激剂不要混淆“浅而广时稀、深层塑形时浓”的区分。浓悬浮液置于浅层可能分布不均 ",
+  "th": "สำหรับสารกระตุ้นคอลลาเจน อย่าปะปนหลักที่ว่า ใช้ตื้นและกว้างให้เจือจาง เติมปริมาตรในชั้นลึกให้เข้มข้น หากวางสารแขวนลอยเข้มข้นในชั้นตื้น การกระจายอาจไม่สม่ำเสมอ "
+ },
+ "지점당 용량은 약 0.2 mL를 기준으로 연부조직 두께를 보고 조절하고 ": {
+  "en": "Use about 0.2 mL per point as a baseline and adjust to soft-tissue thickness ",
+  "ja": "注入点あたりの量は約0.2 mLを基準に軟部組織の厚さを見て調整し ",
+  "zh_tw": "每點注射量以約0.2 mL為基準，依軟組織厚度調整 ",
+  "zh_cn": "每点注射量以约0.2 mL为基准，按软组织厚度调整 ",
+  "th": "ปริมาณต่อจุดใช้ประมาณ 0.2 mL เป็นเกณฑ์ แล้วปรับตามความหนาของเนื้อเยื่ออ่อน "
+ },
+ ", 움직임이 많은 부위는 더 보수적으로 접근한다 ": {
+  "en": ", and take a more conservative approach in mobile areas ",
+  "ja": "、動きの多い部位はより保守的に扱う ",
+  "zh_tw": "，活動較多的部位則更保守處理 ",
+  "zh_cn": "，活动较多的部位则更保守处理 ",
+  "th": " และใช้วิธีที่ระมัดระวังมากขึ้นในบริเวณที่เคลื่อนไหวมาก "
+ },
+ "시술 후 마사지와 다음 회차까지의 간격을 프로토콜에 미리 정해 둔다 ": {
+  "en": "Fix post-treatment massage and the interval to the next session in the protocol in advance ",
+  "ja": "施術後のマッサージと次回までの間隔をプロトコルにあらかじめ決めておく ",
+  "zh_tw": "事先在流程中訂好療程後按摩與到下次療程的間隔 ",
+  "zh_cn": "事先在流程中定好疗程后按摩与到下次疗程的间隔 ",
+  "th": "กำหนดการนวดหลังทำและระยะห่างถึงครั้งถัดไปไว้ในโปรโตคอลล่วงหน้า "
+ },
+ "콜라겐 자극제를 쓴 환자에게는 수개월에서 수년 뒤 늦은 결절 가능성을 설명하고 기록해 둔다 ": {
+  "en": "Explain to patients treated with collagen stimulators the possibility of late nodules months to years later, and record it ",
+  "ja": "コラーゲン刺激剤を使った患者には、数か月から数年後の遅発性結節の可能性を説明し記録しておく ",
+  "zh_tw": "對使用膠原蛋白刺激劑的病人，說明數個月至數年後遲發性結節的可能並留下紀錄 ",
+  "zh_cn": "对使用胶原蛋白刺激剂的患者，说明数个月至数年后迟发性结节的可能并留下记录 ",
+  "th": "สำหรับผู้ป่วยที่ใช้สารกระตุ้นคอลลาเจน ให้อธิบายและบันทึกโอกาสเกิดก้อนช้าในหลายเดือนถึงหลายปีต่อมา "
+ },
+ "이 글의 근거는 대부분 비교 연구가 아니다. PN은 체계적 문헌고찰에서도 근거 수준이 낮음~중간으로 평가되었고, 포함 연구 하나는 철회되었으며 일부 저자는 제조사와 이해관계가 있다 ": {
+  "en": "Most of the evidence in this article does not come from comparative studies. For PN, even the systematic review rated the evidence as low to moderate, one included study was retracted, and some authors have ties to manufacturers ",
+  "ja": "本稿の根拠の大半は比較研究ではない。PNはシステマティックレビューでも根拠の質が低~中と評価され、含まれた研究の一つは撤回されており、一部の著者は製造元と利害関係がある ",
+  "zh_tw": "本文的根據大多不是比較研究。PN即使在系統性回顧中，證據等級也被評為低~中，納入的一項研究已被撤稿，部分作者與製造商有利益關係 ",
+  "zh_cn": "本文的依据大多不是比较研究。PN即使在系统评价中，证据等级也被评为低~中，纳入的一项研究已被撤稿，部分作者与制造商存在利益关系 ",
+  "th": "หลักฐานในบทความนี้ส่วนใหญ่ไม่ใช่งานวิจัยเปรียบเทียบ สำหรับ PN แม้ในการทบทวนอย่างเป็นระบบ ระดับหลักฐานก็ถูกประเมินว่าต่ำ~ปานกลาง งานวิจัยหนึ่งที่รวมไว้ถูกเพิกถอน และผู้เขียนบางคนมีส่วนได้เสียกับผู้ผลิต "
+ },
+ ". PDLLA의 기전은 동물 연구 ": {
+  "en": ". For PDLLA, the mechanism rests on an animal study ",
+  "ja": "。PDLLAの機序は動物研究 ",
+  "zh_tw": "。PDLLA的機轉依據動物研究 ",
+  "zh_cn": "。PDLLA的机制依据动物研究 ",
+  "th": " สำหรับ PDLLA กลไกอาศัยงานวิจัยในสัตว์ "
+ },
+ ", 주입 권고는 전문가 합의 ": {
+  "en": ", and the injection recommendations on expert consensus ",
+  "ja": "、注入の推奨は専門家コンセンサス ",
+  "zh_tw": "，注射建議則依據專家共識 ",
+  "zh_cn": "，注射建议则依据专家共识 ",
+  "th": " ส่วนคำแนะนำการฉีดอาศัยฉันทามติผู้เชี่ยวชาญ "
+ },
+ "와 제조사 의학 책임자의 서신 ": {
+  "en": " and a letter from the manufacturer's medical directors ",
+  "ja": "と製造元メディカルディレクターのレター ",
+  "zh_tw": "與製造商醫學負責人的投書 ",
+  "zh_cn": "与制造商医学负责人的来信 ",
+  "th": " และจดหมายของผู้อำนวยการด้านการแพทย์ของผู้ผลิต "
+ },
+ "에 기댄다. PLLA 권고는 허가 라벨 ": {
+  "en": ". The PLLA recommendations are based on the approved label ",
+  "ja": "に依拠している。PLLAの推奨は承認ラベル ",
+  "zh_tw": "。PLLA的建議則以核准仿單 ",
+  "zh_cn": "。PLLA的建议则以批准说明书 ",
+  "th": " คำแนะนำของ PLLA อิงจากฉลากที่ได้รับอนุมัติ "
+ },
+ ", 후향 차트 리뷰 ": {
+  "en": ", a retrospective chart review ",
+  "ja": "、後ろ向きカルテレビュー ",
+  "zh_tw": "、回溯性病歷回顧 ",
+  "zh_cn": "、回顾性病历回顾 ",
+  "th": " การทบทวนเวชระเบียนย้อนหลัง "
+ },
+ ", 사례 보고 ": {
+  "en": " and a case report ",
+  "ja": "、症例報告 ",
+  "zh_tw": "、病例報告 ",
+  "zh_cn": "、病例报告 ",
+  "th": " และรายงานผู้ป่วย "
+ },
+ "가 바탕이다. 세 성분을 같은 조건에서 직접 비교한 무작위 연구는 찾지 못했고, 국내 허가 사항(적응·용법)도 이번에는 확인하지 못해 글의 수치는 해외 합의문과 미국 라벨 기준이다.": {
+  "en": ". We found no randomised study comparing the three ingredients directly under the same conditions, and we could not confirm the Korean approval details (indications and directions for use) this time, so the figures in this article follow overseas consensus statements and the US label.",
+  "ja": "に基づく。三つの成分を同じ条件で直接比較したランダム化研究は見つからず、韓国での承認事項（適応・用法）も今回は確認できなかったため、本稿の数値は海外のコンセンサスと米国ラベルに基づく。",
+  "zh_tw": "為基礎。未找到在相同條件下直接比較三種成分的隨機研究，此次也未能確認韓國的核准事項（適應症・用法），因此本文數值依據國外共識與美國仿單。",
+  "zh_cn": "为基础。未找到在相同条件下直接比较三种成分的随机研究，此次也未能确认韩国的批准事项（适应证・用法），因此本文数值依据国外共识与美国说明书。",
+  "th": " ไม่พบงานวิจัยแบบสุ่มที่เปรียบเทียบสารทั้งสามชนิดโดยตรงภายใต้เงื่อนไขเดียวกัน และครั้งนี้ยังไม่ได้ยืนยันข้อมูลการอนุมัติในเกาหลี (ข้อบ่งใช้ · วิธีใช้) ตัวเลขในบทความจึงอ้างอิงฉันทามติต่างประเทศและฉลากในสหรัฐฯ"
+ },
+ "PN, PDLLA, PLLA를 같은 이름으로 부르는 순간 희석과 깊이, 간격이 한 가지 설정으로 굳어지기 쉽다. 수화와 구조 지지를 기대하는 재료인지, 콜라겐 반응을 끌어내는 재료인지를 먼저 나누면 층과 농도와 간격이 왜 다른지가 자연스럽게 정리된다. 결절은 그 설정이 어긋난 자리에서 주로 설명되지만, 설정을 맞춰도 늦게 나타날 수 있다는 점까지 함께 기억해 둘 만하다.": {
+  "en": "The moment PN, PDLLA and PLLA are called by the same name, dilution, depth and interval tend to harden into a single setting. Separating first whether a material is expected to provide hydration and structural support or to draw out a collagen response naturally explains why layer, concentration and interval differ. Nodules are mainly explained where those settings go wrong, but it is worth remembering that they can appear late even when the settings are right.",
+  "ja": "PN、PDLLA、PLLAを同じ名前で呼んだ瞬間、希釈と深さ、間隔が一つの設定に固まりやすい。水分保持と構造的支持を期待する素材なのか、コラーゲン反応を引き出す素材なのかをまず分ければ、層と濃度と間隔がなぜ違うのかが自然に整理される。結節はその設定がずれたところで主に説明されるが、設定を合わせても遅れて現れうるという点まで併せて覚えておきたい。",
+  "zh_tw": "一旦把PN、PDLLA、PLLA叫成同一個名稱，稀釋、深度與間隔就容易固定成同一種設定。先區分材料是用來提供保濕與結構支持，還是用來引出膠原蛋白反應，層次、濃度與間隔為何不同便自然清楚。結節主要出現在設定偏差之處，但即使設定正確也可能延遲出現，這一點也值得一併記住。",
+  "zh_cn": "一旦把PN、PDLLA、PLLA叫成同一个名称，稀释、深度与间隔就容易固定成同一种设置。先区分材料是用来提供保湿与结构支持，还是用来引出胶原蛋白反应，层次、浓度与间隔为何不同便自然清楚。结节主要出现在设置偏差之处，但即使设置正确也可能延迟出现，这一点也值得一并记住。",
+  "th": "เมื่อเรียก PN, PDLLA และ PLLA ด้วยชื่อเดียวกัน การเจือจาง ความลึก และระยะห่างมักถูกตั้งเป็นค่าเดียว หากแยกก่อนว่าวัสดุนั้นคาดหวังให้ความชุ่มชื้นและพยุงโครงสร้าง หรือกระตุ้นการตอบสนองของคอลลาเจน ก็จะเข้าใจได้เองว่าทำไมชั้น ความเข้มข้น และระยะห่างจึงต่างกัน ก้อนมักถูกอธิบายในจุดที่การตั้งค่าคลาดเคลื่อน แต่ควรจำไว้ด้วยว่าแม้ตั้งค่าถูกต้องก็อาจเกิดขึ้นช้าได้"
+ },
+ "#스킨부스터주입층": {
+  "en": "#SkinBoosterInjectionLayer",
+  "ja": "#スキンブースター注入層",
+  "zh_tw": "#皮膚助推劑注射層次",
+  "zh_cn": "#皮肤助推剂注射层次",
+  "th": "#ชั้นฉีดสกินบูสเตอร์"
+ },
+ "#스킨부스터결절": {
+  "en": "#SkinBoosterNodules",
+  "ja": "#スキンブースター結節",
+  "zh_tw": "#皮膚助推劑結節",
+  "zh_cn": "#皮肤助推剂结节",
+  "th": "#ก้อนจากสกินบูสเตอร์"
+ },
+ "#스킨부스터": {
+  "en": "#SkinBooster",
+  "ja": "#スキンブースター",
+  "zh_tw": "#皮膚助推劑",
+  "zh_cn": "#皮肤助推剂",
+  "th": "#สกินบูสเตอร์"
+ },
+ "#생체자극제": {
+  "en": "#Biostimulator",
+  "ja": "#バイオスティミュレーター",
+  "zh_tw": "#生物刺激劑",
+  "zh_cn": "#生物刺激剂",
+  "th": "#สารกระตุ้นชีวภาพ"
+ },
+ "#콜라겐자극제": {
+  "en": "#CollagenStimulator",
+  "ja": "#コラーゲン刺激剤",
+  "zh_tw": "#膠原蛋白刺激劑",
+  "zh_cn": "#胶原蛋白刺激剂",
+  "th": "#สารกระตุ้นคอลลาเจน"
+ },
+ "#주입층": {
+  "en": "#InjectionLayer",
+  "ja": "#注入層",
+  "zh_tw": "#注射層次",
+  "zh_cn": "#注射层次",
+  "th": "#ชั้นที่ฉีด"
+ },
+ "#재구성희석": {
+  "en": "#ReconstitutionDilution",
+  "ja": "#再構成希釈",
+  "zh_tw": "#復溶稀釋",
+  "zh_cn": "#复溶稀释",
+  "th": "#การผสมละลายเจือจาง"
+ },
+ "결절을 줄이는 설정 순서": {
+  "en": "Settings that reduce nodules, in order",
+  "ja": "結節を減らす設定の順序",
+  "zh_tw": "減少結節的設定順序",
+  "zh_cn": "减少结节的设置顺序",
+  "th": "ลำดับการตั้งค่าที่ช่วยลดก้อน"
+ },
+ "PN·PDLLA·PLLA는 어디에 얼마나 넣는가: 성분별 주입 층·농도·간격과 결절을 줄이는 설정 | 이윤현의 의학 칼럼": {
+  "en": "PN, PDLLA and PLLA: Where and How Much? Injection Layer, Concentration and Interval by Ingredient, and Settings That Reduce Nodules | LEE YOONHYUN, MD — Medical Columns",
+  "ja": "PN・PDLLA・PLLAはどこにどれだけ入れるか：成分別の注入層・濃度・間隔と結節を減らす設定｜李允賢医師の医学コラム",
+  "zh_tw": "PN・PDLLA・PLLA該注入哪裡、注入多少：各成分的注入層次・濃度・間隔與減少結節的設定｜李允賢醫師醫學專欄",
+  "zh_cn": "PN・PDLLA・PLLA该注射到哪里、注射多少：各成分的注射层次・浓度・间隔与减少结节的设置｜李允贤医生医学专栏",
+  "th": "PN · PDLLA · PLLA ควรฉีดที่ไหนและเท่าไร: ชั้นที่ฉีด ความเข้มข้น และระยะห่างตามชนิดสาร กับการตั้งค่าที่ช่วยลดก้อน (nodule)｜บทความทางการแพทย์ โดย นพ.อี ยุนฮยอน"
+ },
+ "스킨부스터 주입 층, PN, PDLLA, PLLA, 스킨부스터 결절, 스킨부스터, 생체자극제, 콜라겐자극제, 주입층, 재구성희석": {
+  "en": "skin booster injection layer, PN, PDLLA, PLLA, skin booster nodules, skin booster, biostimulator, collagen stimulator, injection layer, reconstitution and dilution",
+  "ja": "スキンブースター 注入層, PN, PDLLA, PLLA, スキンブースター 結節, スキンブースター, バイオスティミュレーター, コラーゲン刺激剤, 注入層, 再構成 希釈",
+  "zh_tw": "皮膚助推劑 注射層次, PN, PDLLA, PLLA, 皮膚助推劑 結節, 皮膚助推劑, 生物刺激劑, 膠原蛋白刺激劑, 注射層次, 復溶 稀釋",
+  "zh_cn": "皮肤助推剂 注射层次, PN, PDLLA, PLLA, 皮肤助推剂 结节, 皮肤助推剂, 生物刺激剂, 胶原蛋白刺激剂, 注射层次, 复溶 稀释",
+  "th": "ชั้นฉีดสกินบูสเตอร์, PN, PDLLA, PLLA, ก้อนจากสกินบูสเตอร์, สกินบูสเตอร์, สารกระตุ้นชีวภาพ, สารกระตุ้นคอลลาเจน, ชั้นที่ฉีด, การผสมละลายเจือจาง"
+ },
+ "PN·PDLLA·PLLA 스킨부스터는 어느 층에 얼마나 넣어야 할까요? 성분별 작용 방식과 권고 주입 층·시술 간격의 차이, 결절과 이어지는 설정값을 근거 수준과 함께 정리했습니다.": {
+  "en": "PN, PDLLA and PLLA skin boosters: which layer, and how much? A summary of how each ingredient works, how the recommended injection layer and session interval differ, and the settings linked to nodules, with the level of evidence for each.",
+  "ja": "PN・PDLLA・PLLAのスキンブースターはどの層にどれだけ入れるべきか。成分別の作用、推奨される注入層・施術間隔の違い、結節と結びつく設定値を根拠の水準とともに整理しました。",
+  "zh_tw": "PN・PDLLA・PLLA皮膚助推劑該注射在哪一層、注射多少？整理各成分的作用方式、建議注射層次與療程間隔的差異，以及與結節相關的設定值，並標示證據等級。",
+  "zh_cn": "PN・PDLLA・PLLA皮肤助推剂该注射在哪一层、注射多少？整理各成分的作用方式、建议注射层次与疗程间隔的差异，以及与结节相关的设置值，并标示证据等级。",
+  "th": "สกินบูสเตอร์ PN · PDLLA · PLLA ควรฉีดชั้นไหนและเท่าไร? สรุปกลไกของแต่ละสาร ความต่างของชั้นที่แนะนำและระยะห่างระหว่างครั้ง และค่าที่ตั้งซึ่งเชื่อมโยงกับก้อน พร้อมระดับหลักฐาน"
+ },
+ "스킨부스터 주입 (PN 폴리뉴클레오타이드)": {
+  "en": "Skin booster injection (PN, polynucleotide)",
+  "ja": "スキンブースター注入（PN ポリヌクレオチド）",
+  "zh_tw": "皮膚助推劑注射（PN 多核苷酸）",
+  "zh_cn": "皮肤助推剂注射（PN 多核苷酸）",
+  "th": "การฉีดสกินบูสเตอร์ (PN โพลีนิวคลีโอไทด์)"
+ },
+ "생체자극제 주입 (PDLLA, PLLA)": {
+  "en": "Biostimulator injection (PDLLA, PLLA)",
+  "ja": "バイオスティミュレーター注入（PDLLA、PLLA）",
+  "zh_tw": "生物刺激劑注射（PDLLA、PLLA）",
+  "zh_cn": "生物刺激剂注射（PDLLA、PLLA）",
+  "th": "การฉีดสารกระตุ้นชีวภาพ (PDLLA, PLLA)"
+ }
+}

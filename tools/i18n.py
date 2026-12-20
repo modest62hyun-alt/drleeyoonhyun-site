@@ -258,8 +258,9 @@ def nums(s):
 def check(ko, tr, lang, problems):
     if nums(ko) != nums(tr):
         problems.append(f"[숫자] {lang}: {ko[:40]}… 원문 {sorted(nums(ko).elements())} / 번역 {sorted(nums(tr).elements())}")
+    ko_g = re.sub(r"주사(?=용수|기|제|액|바늘)", "", ko)   # '주사(酒皶)'와 주사용수·주사기 같은 '주사(注射)'를 구분
     for term, want in GLOSS.items():
-        if term in ko and want[lang].lower().replace(" ", "") not in tr.lower().replace(" ", ""):
+        if term in ko_g and want[lang].lower().replace(" ", "") not in tr.lower().replace(" ", ""):
             problems.append(f"[용어] {lang}: '{term}' → '{want[lang]}' 이(가) 없음: {tr[:50]}…")
 
 # ---------- 칼럼 ----------

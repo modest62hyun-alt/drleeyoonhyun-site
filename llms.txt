@@ -25,12 +25,17 @@
 
 ## Other languages
 - English: https://drleeyoonhyun.com/en/
+  - PN, PDLLA and PLLA: Where and How Much? Injection Layer, Concentration and Interval by Ingredient, and Settings That Reduce Nodules: https://drleeyoonhyun.com/en/columns/pn-pdlla-plla-injection-depth-dilution
   - 532nm vs 1064nm: Choosing Wavelength and Pulse Duration by Vessel Size and Depth: https://drleeyoonhyun.com/en/columns/vascular-laser-532-1064nm-pulse-width
 - 日本語: https://drleeyoonhyun.com/ja/
+  - PN・PDLLA・PLLAはどこにどれだけ入れるか：成分別の注入層・濃度・間隔と結節を減らす設定: https://drleeyoonhyun.com/ja/columns/pn-pdlla-plla-injection-depth-dilution
   - 532nmと1064nm：血管の太さ・深さで波長とパルス幅を選ぶ方法: https://drleeyoonhyun.com/ja/columns/vascular-laser-532-1064nm-pulse-width
 - 繁體中文: https://drleeyoonhyun.com/zh-tw/
+  - PN・PDLLA・PLLA該注入哪裡、注入多少：各成分的注入層次・濃度・間隔與減少結節的設定: https://drleeyoonhyun.com/zh-tw/columns/pn-pdlla-plla-injection-depth-dilution
   - 532nm與1064nm：依血管粗細與深度選擇波長和脈衝寬度: https://drleeyoonhyun.com/zh-tw/columns/vascular-laser-532-1064nm-pulse-width
 - 简体中文: https://drleeyoonhyun.com/zh-cn/
+  - PN・PDLLA・PLLA该注射到哪里、注射多少：各成分的注射层次・浓度・间隔与减少结节的设置: https://drleeyoonhyun.com/zh-cn/columns/pn-pdlla-plla-injection-depth-dilution
   - 532nm与1064nm：依血管粗细与深度选择波长和脉宽: https://drleeyoonhyun.com/zh-cn/columns/vascular-laser-532-1064nm-pulse-width
 - ไทย: https://drleeyoonhyun.com/th/
+  - PN · PDLLA · PLLA ควรฉีดที่ไหนและเท่าไร: ชั้นที่ฉีด ความเข้มข้น และระยะห่างตามชนิดสาร กับการตั้งค่าที่ช่วยลดก้อน (nodule): https://drleeyoonhyun.com/th/columns/pn-pdlla-plla-injection-depth-dilution
   - 532nm และ 1064nm: เลือกความยาวคลื่นและความกว้างพัลส์ตามขนาดและความลึกของหลอดเลือด: https://drleeyoonhyun.com/th/columns/vascular-laser-532-1064nm-pulse-width
