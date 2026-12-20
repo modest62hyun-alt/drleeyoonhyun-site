@@ -171,7 +171,7 @@ def hreflang(path, langs):
 def switcher(cur, path, langs):
     a = []
     for l in langs:
-        href = url_of(l, path).replace(SITE, "") or "/"
+        href = url_of(l, "").replace(SITE, "") or "/"   # 언어 메뉴는 그 언어의 첫 화면으로
         cls = ' aria-current="true"' if l == cur else ""
         a.append(f'<a href="{href}" hreflang="{LANGS[l]["hl"]}" lang="{LANGS[l]["html"]}"{cls}>{LANGS[l]["menu"]}</a>')
     label = "언어" if cur == "ko" else UI[cur]["lang"]
