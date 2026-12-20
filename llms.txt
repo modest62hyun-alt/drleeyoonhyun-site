@@ -21,3 +21,15 @@
 ## 칼럼
 - https://drleeyoonhyun.com/#columns
 - 532nm와 1064nm, 혈관 크기·깊이에 맞춰 파장과 펄스폭을 고르는 법: https://drleeyoonhyun.com/columns/vascular-laser-532-1064nm-pulse-width
+
+## Other languages
+- English: https://drleeyoonhyun.com/en/
+  - 532nm vs 1064nm: Choosing Wavelength and Pulse Duration by Vessel Size and Depth: https://drleeyoonhyun.com/en/columns/vascular-laser-532-1064nm-pulse-width
+- 日本語: https://drleeyoonhyun.com/ja/
+  - 532nmと1064nm：血管の太さ・深さで波長とパルス幅を選ぶ方法: https://drleeyoonhyun.com/ja/columns/vascular-laser-532-1064nm-pulse-width
+- 繁體中文: https://drleeyoonhyun.com/zh-tw/
+  - 532nm與1064nm：依血管粗細與深度選擇波長和脈衝寬度: https://drleeyoonhyun.com/zh-tw/columns/vascular-laser-532-1064nm-pulse-width
+- 简体中文: https://drleeyoonhyun.com/zh-cn/
+  - 532nm与1064nm：依血管粗细与深度选择波长和脉宽: https://drleeyoonhyun.com/zh-cn/columns/vascular-laser-532-1064nm-pulse-width
+- ไทย: https://drleeyoonhyun.com/th/
+  - 532nm และ 1064nm: เลือกความยาวคลื่นและความกว้างพัลส์ตามขนาดและความลึกของหลอดเลือด: https://drleeyoonhyun.com/th/columns/vascular-laser-532-1064nm-pulse-width

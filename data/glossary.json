@@ -1,0 +1,9 @@
+{
+ "선택적 광열분해": {"en": "selective photothermolysis", "ja": "選択的光熱融解", "zh_tw": "選擇性光熱分解", "zh_cn": "选择性光热作用", "th": "selective photothermolysis"},
+ "열완화시간": {"en": "thermal relaxation time", "ja": "熱緩和時間", "zh_tw": "熱鬆弛時間", "zh_cn": "热弛豫时间", "th": "thermal relaxation time"},
+ "펄스폭": {"en": "pulse duration", "ja": "パルス幅", "zh_tw": "脈衝寬度", "zh_cn": "脉宽", "th": "ความกว้างพัลส์"},
+ "주사": {"en": "rosacea", "ja": "酒さ", "zh_tw": "酒糟", "zh_cn": "玫瑰痤疮", "th": "โรซาเชีย"},
+ "모세혈관 확장": {"en": "telangiectasia", "ja": "毛細血管拡張", "zh_tw": "微血管擴張", "zh_cn": "毛细血管扩张", "th": "เส้นเลือดฝอยขยาย"},
+ "모세혈관확장": {"en": "telangiectasia", "ja": "毛細血管拡張", "zh_tw": "微血管擴張", "zh_cn": "毛细血管扩张", "th": "เส้นเลือดฝอยขยาย"},
+ "멜라닌": {"en": "melanin", "ja": "メラニン", "zh_tw": "黑色素", "zh_cn": "黑色素", "th": "เมลานิน"}
+}

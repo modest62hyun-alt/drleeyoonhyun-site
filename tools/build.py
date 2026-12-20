@@ -66,3 +66,9 @@ llms = f"""# {c['name']} ({c['name_en']})
 """ + "\n".join(f"- {x}" for x in ko["full"] + [ko["education"]]) + "\n\n## 채널\n" + "\n".join(f"- {x['label']}: {x['url']}" for x in c["channels"]) + "\n\n## 칼럼\n- https://drleeyoonhyun.com/#columns\n" + "".join(f"- {t}: https://drleeyoonhyun.com/columns/{p.stem}\n" for p, t in sorted(((p, (re.search(r"<h1>(.*?)</h1>", p.read_text(encoding='utf-8'), re.S) or [None, p.stem])[1]) for p in (root/"columns").glob("*.html")), key=lambda x: x[0].name))
 (root/"llms.txt").write_text(llms, encoding="utf-8")
 print("완료:", ", ".join(f.name for f in files))
+
+# 외국어판(언어별 첫 화면·칼럼·hreflang·sitemap)
+import importlib.util as _u
+_s = _u.spec_from_file_location("i18n", root/"tools/i18n.py"); _m = _u.module_from_spec(_s); _s.loader.exec_module(_m)
+_rc = _m.main()
+if _rc: raise SystemExit(_rc)
