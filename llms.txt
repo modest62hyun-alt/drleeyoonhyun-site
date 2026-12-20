@@ -20,6 +20,7 @@
 
 ## 칼럼
 - https://drleeyoonhyun.com/#columns
+- PN·PDLLA·PLLA는 어디에 얼마나 넣는가: 성분별 주입 층·농도·간격과 결절을 줄이는 설정: https://drleeyoonhyun.com/columns/pn-pdlla-plla-injection-depth-dilution
 - 532nm와 1064nm, 혈관 크기·깊이에 맞춰 파장과 펄스폭을 고르는 법: https://drleeyoonhyun.com/columns/vascular-laser-532-1064nm-pulse-width
 
 ## Other languages
