@@ -171,6 +171,7 @@ def meta_block(lang):
         '<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">',
         '<link rel="apple-touch-icon" href="/apple-touch-icon.png">',
         '<meta name="theme-color" content="#2F6F62">',
+        '<meta name="naver-site-verification" content="4e3e4c0a41c2ec2848859f3b9d1c8031e99f07fd">',
         f'<meta property="og:image" content="{img}">',
         '<meta property="og:image:width" content="1200">', '<meta property="og:image:height" content="630">',
         f'<meta property="og:locale" content="{OG_LOCALE[lang]}">',
