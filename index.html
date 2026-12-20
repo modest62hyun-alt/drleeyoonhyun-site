@@ -68,13 +68,14 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--scrub);outline-offs
 /* 저자 */
 .author{border-top:2px solid var(--ink);padding-top:20px}
 .author .who{font-family:var(--serif);font-size:22px;font-weight:600;margin:0}
+.who .nw{white-space:nowrap}
 .author .spec{color:var(--scrub);font-weight:600;margin:2px 0 18px;font-size:15px}
 .timeline{list-style:none;margin:0;padding:0 0 0 18px;border-left:1px solid var(--rule);font-size:15px}
 .timeline li{position:relative;padding:0 0 14px}
 .timeline li::before{content:"";position:absolute;left:-23px;top:9px;width:9px;height:9px;border-radius:50%;background:var(--paper);border:1.5px solid var(--soft)}
 .timeline li.now::before{background:var(--scrub);border-color:var(--scrub)}
 .timeline .when{display:block;font-size:12.5px;color:var(--soft)}
-.edu{font-size:14px;color:var(--soft);margin:8px 0 0;padding-top:14px;border-top:1px solid var(--rule)}
+.edu{font-size:15px;line-height:1.7;color:var(--ink);margin:8px 0 0;padding-top:14px;border-top:1px solid var(--rule)}
 
 /* 칼럼 본문 */
 .article{max-width:720px;margin:0 auto;padding:56px 0 80px}
@@ -103,10 +104,11 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;font-size:13.5px;col
   .toc a{grid-template-columns:1fr;gap:4px}
 }
 
+.channels .ico{width:20px;height:20px;flex:none}
 .chan-title{font-size:15px;font-weight:600;margin:28px 0 8px}
 .channels{list-style:none;margin:0;padding:0;font-size:15px}
 .channels li{border-bottom:1px solid var(--rule)}
-.channels a{display:block;padding:9px 0;text-decoration:none;color:var(--scrub)}
+.channels a{display:flex;align-items:center;gap:10px;padding:9px 0;text-decoration:none;color:var(--scrub)}
 .channels a:hover{text-decoration:underline}
 </style>
 <!-- PERSON:START -->
@@ -195,7 +197,7 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;font-size:13.5px;col
     <aside id="author" aria-labelledby="author-title">
       <div class="author">
 <!-- CAREER:START -->
-        <h2 class="who" id="author-title">의사 이윤현 진료총괄원장 | 외과 전문의</h2>
+        <h2 class="who" id="author-title"><span class="nw">의사 이윤현 진료총괄원장</span> | <span class="nw">외과 전문의</span></h2>
         <ul class="timeline">
           <li class="now">현) 에르네의원(HERNE Clinic) 진료총괄원장</li>
           <li>전) 벨리셀의원(Vellicell) 원장</li>
@@ -207,11 +209,11 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;font-size:13.5px;col
 <!-- CHANNELS:START -->
         <h3 class="chan-title">다른 채널</h3>
         <ul class="channels">
-          <li><a href="https://blog.naver.com/makexperience" rel="me noopener" target="_blank">네이버 블로그</a></li>
-          <li><a href="https://www.youtube.com/@drlee_skinblueprint" rel="me noopener" target="_blank">유튜브 · 닥터리의 피부 청사진</a></li>
-          <li><a href="https://www.threads.com/@h.c._cm" rel="me noopener" target="_blank">스레드 한국</a></li>
-          <li><a href="https://www.threads.com/@h.c._cm.jp" rel="me noopener" target="_blank">スレッズ 日本</a></li>
-          <li><a href="https://www.threads.com/@h.c._cm.tw" rel="me noopener" target="_blank">Threads 台灣</a></li>
+          <li><a href="https://blog.naver.com/makexperience" rel="me noopener" target="_blank"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5" fill="#03C75A"/><path d="M7 6.5h3.4l3.3 5V6.5H17v11h-3.4l-3.3-5v5H7z" fill="#fff"/></svg><span>네이버 블로그</span></a></li>
+          <li><a href="https://www.youtube.com/@drlee_skinblueprint" rel="me noopener" target="_blank"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect y="4" width="24" height="16" rx="5" fill="#FF0000"/><path d="M10 8.5v7l6-3.5z" fill="#fff"/></svg><span>유튜브 · 닥터리의 피부 청사진</span></a></li>
+          <li><a href="https://www.threads.com/@h.c._cm" rel="me noopener" target="_blank"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="6" fill="#000"/><text x="12" y="17" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" font-family="Arial,sans-serif">@</text></svg><span>스레드 한국</span></a></li>
+          <li><a href="https://www.threads.com/@h.c._cm.jp" rel="me noopener" target="_blank"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="6" fill="#000"/><text x="12" y="17" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" font-family="Arial,sans-serif">@</text></svg><span>スレッズ 日本</span></a></li>
+          <li><a href="https://www.threads.com/@h.c._cm.tw" rel="me noopener" target="_blank"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="6" fill="#000"/><text x="12" y="17" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" font-family="Arial,sans-serif">@</text></svg><span>Threads 台灣</span></a></li>
         </ul>
 <!-- CHANNELS:END -->
       </div>

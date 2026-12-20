@@ -11,12 +11,21 @@ def put(text, tag, block):
     return pat.sub(lambda m: m.group(1) + "\n" + block + "\n" + m.group(2), text)
 
 items = "\n".join(f'          <li{" class=\"now\"" if i==0 else ""}>{esc(x)}</li>' for i, x in enumerate(ko["full"]))
-career = f'''        <h2 class="who" id="author-title">{esc(ko["headline"])}</h2>
+career = f'''        <h2 class="who" id="author-title">{" | ".join(f'<span class="nw">{esc(x)}</span>' for x in ko["headline"].split(" | "))}</h2>
         <ul class="timeline">
 {items}
         </ul>
         <p class="edu">{esc(ko["education"])}</p>'''
-chan = "\n".join(f'          <li><a href="{esc(x["url"])}" rel="me noopener" target="_blank">{esc(x["label"])}</a></li>' for x in c["channels"])
+ICONS = {
+  "naver": '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5" fill="#03C75A"/><path d="M7 6.5h3.4l3.3 5V6.5H17v11h-3.4l-3.3-5v5H7z" fill="#fff"/></svg>',
+  "youtube": '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect y="4" width="24" height="16" rx="5" fill="#FF0000"/><path d="M10 8.5v7l6-3.5z" fill="#fff"/></svg>',
+  "threads": '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="6" fill="#000"/><text x="12" y="17" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" font-family="Arial,sans-serif">@</text></svg>',
+}
+def icon(url):
+    for k in ICONS:
+        if k in url: return ICONS[k]
+    return ""
+chan = "\n".join(f'          <li><a href="{esc(x["url"])}" rel="me noopener" target="_blank">{icon(x["url"])}<span>{esc(x["label"])}</span></a></li>' for x in c["channels"])
 channels = f'''        <h3 class="chan-title">다른 채널</h3>
         <ul class="channels">
 {chan}
