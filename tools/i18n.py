@@ -69,6 +69,14 @@ UI = {
             edu_sep=(", ", ": "), font="Noto+Serif+Thai", fam='"Noto Serif Thai"',
             art=dict(epi="หนังกำพร้า", der="หนังแท้", fat="ไขมันใต้ผิวหนัง", smas="SMAS", mus="กล้ามเนื้อ")),
 }
+ABOUT = {
+ "ko": dict(title="저자 소개", intro="외과 전문의 이윤현 진료총괄원장의 소개 페이지입니다. 이 사이트의 칼럼은 모두 직접 쓰고, 논문과 전문가 합의를 근거로 참고문헌을 붙입니다.", career="경력", chan="채널", back="칼럼 목록으로"),
+ "en": dict(title="About the author", intro="This page introduces LEE YOONHYUN, MD, a board-certified general surgeon. Every column on this site is written by him and cites research papers and expert consensus.", career="Career", chan="Channels", back="Back to columns"),
+ "ja": dict(title="著者紹介", intro="外科専門医・李允賢（イ・ユンヒョン）医師の紹介ページです。このサイトのコラムはすべて本人が執筆し、論文や専門家コンセンサスを根拠に参考文献を付けています。", career="経歴", chan="チャンネル", back="コラム一覧へ"),
+ "zh_tw": dict(title="作者介紹", intro="這是外科專科醫師李允賢的介紹頁。本站專欄皆由本人撰寫，並以論文與專家共識為依據附上參考文獻。", career="經歷", chan="頻道", back="回到專欄目錄"),
+ "zh_cn": dict(title="作者介绍", intro="这是外科专科医生李允贤的介绍页。本站专栏均由本人撰写，并以论文与专家共识为依据附上参考文献。", career="经历", chan="频道", back="返回专栏目录"),
+ "th": dict(title="เกี่ยวกับผู้เขียน", intro="หน้านี้แนะนำ นพ.อี ยุนฮยอน แพทย์ผู้เชี่ยวชาญด้านศัลยศาสตร์ทั่วไป บทความทุกเรื่องในเว็บไซต์นี้เขียนโดยตัวแพทย์เอง และมีเอกสารอ้างอิงจากงานวิจัยและฉันทามติของผู้เชี่ยวชาญ", career="ประวัติการทำงาน", chan="ช่องทาง", back="กลับไปที่บทความ"),
+}
 KO_ART = dict(epi="표피", der="진피", fat="피하지방", smas="근막(SMAS)", mus="근육")
 CHAN = {  # 채널 이름(언어별). 순서: 그 나라 계정을 먼저
  "blog":  {"en": "Naver Blog (Korean)", "ja": "NAVERブログ（韓国語）", "zh_tw": "NAVER部落格（韓文）", "zh_cn": "NAVER博客（韩文）", "th": "บล็อก NAVER (ภาษาเกาหลี)"},
@@ -154,6 +162,20 @@ def hero_art(lang):
     <path d="M368 356 H384" stroke="currentColor" opacity=".4"/><text x="390" y="360">{esc(a['mus'])}</text>
   </g>
 </svg>'''
+
+OG_LOCALE = {"ko": "ko_KR", "en": "en_US", "ja": "ja_JP", "zh_tw": "zh_TW", "zh_cn": "zh_CN", "th": "th_TH"}
+def meta_block(lang):
+    img = f"{SITE}/og/{LANGS[lang]['dir'] or 'ko'}.png"
+    return "\n".join([
+        '<link rel="icon" href="/favicon.svg" type="image/svg+xml">',
+        '<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">',
+        '<link rel="apple-touch-icon" href="/apple-touch-icon.png">',
+        '<meta name="theme-color" content="#2F6F62">',
+        f'<meta property="og:image" content="{img}">',
+        '<meta property="og:image:width" content="1200">', '<meta property="og:image:height" content="630">',
+        f'<meta property="og:locale" content="{OG_LOCALE[lang]}">',
+        '<meta name="twitter:card" content="summary_large_image">',
+        f'<meta name="twitter:image" content="{img}">'])
 
 def put(text, tag, block):
     pat = re.compile(rf"(<!-- {tag}:START -->).*?(<!-- {tag}:END -->)", re.S)
@@ -320,6 +342,81 @@ def make_home(ko_index, lang, cols):
     h = h.replace("</head>", font_link(lang) + "\n</head>", 1)
     return h
 
+def make_about(lang):
+    a = ABOUT[lang]; m = M[lang]
+    title_site = "이윤현의 의학 칼럼" if lang == "ko" else UI[lang]["site"]
+    pre = "/" + LANGS[lang]["dir"] if lang != "ko" else ""
+    parts = split_head(m["headline"])
+    j, colon = (", ", ": ") if lang == "ko" else UI[lang]["edu_sep"]
+    items = "\n".join(f'      <li{" class=\"now\"" if i == 0 else ""}>{esc(x)}</li>' for i, x in enumerate(m["full"]))
+    edu = "\n".join(f"      <li>{esc(x)}</li>" for x in m["education_list"])
+    nav = ("칼럼", "저자") if lang == "ko" else UI[lang]["nav"]
+    foot = "이 사이트의 글은 일반적인 의학 정보이며 개인 진료를 대신하지 않습니다. © 2026 LEE YOONHYUN" if lang == "ko" else UI[lang]["foot"]
+    ld = {"@context": "https://schema.org", "@type": "ProfilePage", "url": url_of(lang, "about"), "inLanguage": LANGS[lang]["html"],
+          "name": f'{a["title"]} | {title_site}', "mainEntity": {"@id": f"{SITE}/#person"}}
+    css = (root / "style.css").read_text(encoding="utf-8")
+    return f"""<!doctype html>
+<html lang="{LANGS[lang]['html']}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(a['title'])} | {esc(title_site)}</title>
+<meta name="description" content="{esc(a['intro'])}">
+<link rel="canonical" href="{url_of(lang, 'about')}">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="{esc(a['title'])} | {esc(title_site)}">
+<meta property="og:description" content="{esc(a['intro'])}">
+<meta property="og:url" content="{url_of(lang, 'about')}">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
+<style>
+{css}
+.about{{max-width:720px;margin:0 auto;padding:56px 0 80px}}
+.about h1{{font-family:var(--serif);font-size:clamp(30px,5vw,44px);line-height:1.3;margin:0 0 8px}}
+.about .who{{font-size:20px;font-weight:600;margin:0 0 24px}}
+.about .intro{{font-size:18px;color:var(--soft);margin:0 0 40px}}
+.about h2{{font-size:18px;margin:40px 0 14px;padding-top:16px;border-top:2px solid var(--ink)}}
+.about .plain{{list-style:none;padding:0;margin:0}}
+.about .plain li{{padding:8px 0;border-bottom:1px solid var(--rule)}}
+.about .back{{display:inline-block;margin-top:40px;color:var(--scrub)}}
+</style>
+{font_link(lang) if lang != "ko" else '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700&display=swap">'}
+<script type="application/ld+json">
+{json.dumps(ld, ensure_ascii=False, indent=1)}
+</script>
+<!-- PERSON:START -->
+{person_ld(lang) if lang != "ko" else ""}
+<!-- PERSON:END -->
+</head>
+<body>
+<div class="wrap">
+  <header class="masthead">
+    <a class="brand" href="{pre}/">LEE YOONHYUN</a>
+    <nav aria-label="menu"><a href="{pre}/#columns">{esc(nav[0])}</a><a href="{pre}/about" aria-current="page">{esc(nav[1])}</a></nav>
+  </header>
+  <main class="about">
+    <h1>{esc(a['title'])}</h1>
+    <p class="who">{esc(' | '.join(parts))}</p>
+    <p class="intro">{esc(a['intro'])}</p>
+    <h2>{esc(a['career'])}</h2>
+    <ul class="timeline">
+{items}
+    </ul>
+    <h2>{esc(m['education_title'])}</h2>
+    <ul class="plain">
+{edu}
+    </ul>
+    <div class="author">
+<!-- CHANNELS:START -->
+<!-- CHANNELS:END -->
+    </div>
+    <a class="back" href="{pre}/#columns">{esc(a['back'])}</a>
+  </main>
+</div>
+<footer><div class="wrap">{esc(foot)}</div></footer>
+</body>
+</html>
+"""
+
 def meta_of(page):
     t = re.search(r"<h1>(.*?)</h1>", page, re.S).group(1)
     d = re.search(r'<meta name="description" content="([^"]*)"', page).group(1)
@@ -355,19 +452,30 @@ def main():
         cols = sorted(made[lang], key=lambda c: c["date"], reverse=True)
         (root / LANGS[lang]["dir"]).mkdir(exist_ok=True)
         (root / LANGS[lang]["dir"] / "index.html").write_text(make_home(ko_index, lang, cols), encoding="utf-8")
-    # hreflang·언어 메뉴 (한국어 포함 모든 페이지)
+    # 저자 소개
     all_langs = ["ko"] + FOREIGN
-    pages = [("", l) for l in all_langs]
+    for lang in all_langs:
+        d = root / LANGS[lang]["dir"] if lang != "ko" else root
+        (d / "about.html").write_text(make_about(lang), encoding="utf-8")
+    # hreflang·언어 메뉴 (한국어 포함 모든 페이지)
+    pages = [("", l) for l in all_langs] + [("about", l) for l in all_langs]
     for slug, ls in done.items():
         pages += [(f"columns/{slug}", l) for l in ["ko"] + ls]
     for path, lang in pages:
-        langs = all_langs if not path else ["ko"] + done[path.split("/")[1]]
+        langs = all_langs if not path.startswith("columns/") else ["ko"] + done[path.split("/")[1]]
         f = root / LANGS[lang]["dir"] / (path + ".html" if path else "index.html") if lang != "ko" else root / (path + ".html" if path else "index.html")
         t = f.read_text(encoding="utf-8")
         if "<!-- HREFLANG:START -->" not in t:
             t = t.replace("</head>", "<!-- HREFLANG:START -->\n<!-- HREFLANG:END -->\n</head>", 1)
         if "<!-- LANGS:START -->" not in t:
             t = t.replace("</header>", "<!-- LANGS:START -->\n<!-- LANGS:END -->\n  </header>", 1)
+        if "<!-- META:START -->" not in t:
+            t = t.replace("</head>", "<!-- META:START -->\n<!-- META:END -->\n</head>", 1)
+        t = put(t, "META", meta_block(lang))
+        pre = "/" + LANGS[lang]["dir"] if lang != "ko" else ""
+        t = re.sub(r'href="(?:/[a-z-]+)?/?#author"', f'href="{pre}/about"', t)
+        if path == "about":
+            t = put(t, "CHANNELS", channels_block(lang))
         t = put(t, "HREFLANG", hreflang(path, langs))
         t = put(t, "LANGS", "    " + switcher(lang, path, langs))
         if lang == "ko" and not path:

@@ -1,0 +1,18 @@
+name: IndexNow (Bing·ChatGPT 검색에 새 글 알리기)
+on:
+  push:
+    branches: [main]
+    paths: ["sitemap.xml"]
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cloudflare 배포 기다리기
+        run: sleep 120
+      - name: IndexNow 보내기
+        run: |
+          URLS=$(grep -o '<loc>[^<]*</loc>' sitemap.xml | sed 's/<[^>]*>//g' | python3 -c 'import sys,json;print(json.dumps([l.strip() for l in sys.stdin if l.strip()]))')
+          curl -sS -X POST https://api.indexnow.org/indexnow -H 'Content-Type: application/json; charset=utf-8' \
+            -d "{\"host\":\"drleeyoonhyun.com\",\"key\":\"48c8e501f87bd746e060bcd3a9d88865\",\"keyLocation\":\"https://drleeyoonhyun.com/48c8e501f87bd746e060bcd3a9d88865.txt\",\"urlList\":$URLS}" -w '\nHTTP %{http_code}\n'
