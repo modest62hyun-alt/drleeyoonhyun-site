@@ -483,6 +483,16 @@ def main():
             t = put(t, "HERO", hero_art("ko"))
             t = put(t, "CHANNELS", channels_block("ko"))
         f.write_text(t, encoding="utf-8")
+    # 번역이 아직 없는 한국어 칼럼에도 아이콘·미리보기·언어 메뉴(한국어만)
+    for p in sorted((root / "columns").glob("*.html")):
+        if p.stem in done: continue
+        t = p.read_text(encoding="utf-8")
+        for tag, where in (("META", "</head>"), ("LANGS", "</header>")):
+            if f"<!-- {tag}:START -->" not in t:
+                t = t.replace(where, f"<!-- {tag}:START -->\n<!-- {tag}:END -->\n{'  ' if where == '</header>' else ''}{where}", 1)
+        t = put(t, "META", meta_block("ko"))
+        t = re.sub(r'href="/?#author"', 'href="/about"', t)
+        p.write_text(t, encoding="utf-8")
     # sitemap
     urls = [url_of(l, p) for p, l in pages]
     for p in sorted((root / "columns").glob("*.html")):
