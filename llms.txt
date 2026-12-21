@@ -8,6 +8,7 @@
 - 현) 에르네의원(HERNE Clinic) 진료총괄원장
 - 전) 벨리셀의원(Vellicell) 원장
 - 전) 비엘에스의원(BLS) 본점 원장
+- 전) 청와대 의무실장(대통령 수행주치의)
 - 전) 분당서울대학교병원 외래진료교수
 - 학력·수련: 서울대학교 의과대학 졸업, 분당서울대학교병원 외과 전공의 수료
 
@@ -20,22 +21,28 @@
 
 ## 칼럼
 - https://drleeyoonhyun.com/#columns
+- 단극성 고주파를 반복하면 피부가 얇아지나: 콜라겐 변성·재형성 시간축으로 정하는 시술 간격과 에너지: https://drleeyoonhyun.com/columns/monopolar-rf-repeat-skin-thinning-interval
 - PN·PDLLA·PLLA는 어디에 얼마나 넣는가: 성분별 주입 층·농도·간격과 결절을 줄이는 설정: https://drleeyoonhyun.com/columns/pn-pdlla-plla-injection-depth-dilution
 - 532nm와 1064nm, 혈관 크기·깊이에 맞춰 파장과 펄스폭을 고르는 법: https://drleeyoonhyun.com/columns/vascular-laser-532-1064nm-pulse-width
 
 ## Other languages
 - English: https://drleeyoonhyun.com/en/
+  - Does Repeated Monopolar RF Thin the Skin? Setting Treatment Interval and Energy on the Timeline of Collagen Denaturation and Remodeling: https://drleeyoonhyun.com/en/columns/monopolar-rf-repeat-skin-thinning-interval
   - PN, PDLLA and PLLA: Where and How Much? Injection Layer, Concentration and Interval by Ingredient, and Settings That Reduce Nodules: https://drleeyoonhyun.com/en/columns/pn-pdlla-plla-injection-depth-dilution
   - 532nm vs 1064nm: Choosing Wavelength and Pulse Duration by Vessel Size and Depth: https://drleeyoonhyun.com/en/columns/vascular-laser-532-1064nm-pulse-width
 - 日本語: https://drleeyoonhyun.com/ja/
+  - 単極型高周波を繰り返すと皮膚は薄くなるか：コラーゲン変性・リモデリングの時間軸で決める施術間隔とエネルギー: https://drleeyoonhyun.com/ja/columns/monopolar-rf-repeat-skin-thinning-interval
   - PN・PDLLA・PLLAはどこにどれだけ入れるか：成分別の注入層・濃度・間隔と結節を減らす設定: https://drleeyoonhyun.com/ja/columns/pn-pdlla-plla-injection-depth-dilution
   - 532nmと1064nm：血管の太さ・深さで波長とパルス幅を選ぶ方法: https://drleeyoonhyun.com/ja/columns/vascular-laser-532-1064nm-pulse-width
 - 繁體中文: https://drleeyoonhyun.com/zh-tw/
+  - 反覆單極射頻會讓皮膚變薄嗎：依膠原蛋白變性・重塑的時間軸決定療程間隔與能量: https://drleeyoonhyun.com/zh-tw/columns/monopolar-rf-repeat-skin-thinning-interval
   - PN・PDLLA・PLLA該注入哪裡、注入多少：各成分的注入層次・濃度・間隔與減少結節的設定: https://drleeyoonhyun.com/zh-tw/columns/pn-pdlla-plla-injection-depth-dilution
   - 532nm與1064nm：依血管粗細與深度選擇波長和脈衝寬度: https://drleeyoonhyun.com/zh-tw/columns/vascular-laser-532-1064nm-pulse-width
 - 简体中文: https://drleeyoonhyun.com/zh-cn/
+  - 反复单极射频会让皮肤变薄吗：依胶原蛋白变性・重塑的时间轴决定疗程间隔与能量: https://drleeyoonhyun.com/zh-cn/columns/monopolar-rf-repeat-skin-thinning-interval
   - PN・PDLLA・PLLA该注射到哪里、注射多少：各成分的注射层次・浓度・间隔与减少结节的设置: https://drleeyoonhyun.com/zh-cn/columns/pn-pdlla-plla-injection-depth-dilution
   - 532nm与1064nm：依血管粗细与深度选择波长和脉宽: https://drleeyoonhyun.com/zh-cn/columns/vascular-laser-532-1064nm-pulse-width
 - ไทย: https://drleeyoonhyun.com/th/
+  - ทำคลื่นวิทยุความถี่สูงแบบโมโนโพลาร์ซ้ำ ผิวจะบางลงหรือไม่: กำหนดระยะห่างและพลังงานตามลำดับเวลาของการเสื่อมสภาพและการสร้างคอลลาเจนใหม่: https://drleeyoonhyun.com/th/columns/monopolar-rf-repeat-skin-thinning-interval
   - PN · PDLLA · PLLA ควรฉีดที่ไหนและเท่าไร: ชั้นที่ฉีด ความเข้มข้น และระยะห่างตามชนิดสาร กับการตั้งค่าที่ช่วยลดก้อน (nodule): https://drleeyoonhyun.com/th/columns/pn-pdlla-plla-injection-depth-dilution
   - 532nm และ 1064nm: เลือกความยาวคลื่นและความกว้างพัลส์ตามขนาดและความลึกของหลอดเลือด: https://drleeyoonhyun.com/th/columns/vascular-laser-532-1064nm-pulse-width
