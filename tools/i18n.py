@@ -324,8 +324,8 @@ def make_home(ko_index, lang, cols):
     h = re.sub(r'<link rel="alternate" hreflang="ko" href="[^"]*">\n?', "", h)
     pre = "/" + LANGS[lang]["dir"]
     h = h.replace('<a class="brand" href="/">', f'<a class="brand" href="{pre}/">')
-    h = re.sub(r'<nav aria-label="[^"]*"><a href="#columns">[^<]*</a><a href="#author">[^<]*</a></nav>',
-               f'<nav aria-label="{esc(u["menu"])}"><a href="#columns">{esc(u["nav"][0])}</a><a href="#author">{esc(u["nav"][1])}</a></nav>', h)
+    h = re.sub(r'<nav aria-label="[^"]*"><a href="#columns">[^<]*</a><a href="(?:#author|/about)">[^<]*</a></nav>',
+               f'<nav aria-label="{esc(u["menu"])}"><a href="#columns">{esc(u["nav"][0])}</a><a href="{pre}/about">{esc(u["nav"][1])}</a></nav>', h)
     h = re.sub(r"<h1>.*?</h1>", f"<h1>{u['h1']}</h1>", h, flags=re.S)
     h = re.sub(r'<p class="pledge">.*?</p>', f'<p class="pledge">{esc(u["pledge"])} <strong>{esc(u["pledge2"])}</strong></p>', h, flags=re.S)
     h = re.sub(r'(<h2 class="section-title" id="columns-title">)[^<]*', lambda m: m.group(1) + esc(u["toc"]), h)

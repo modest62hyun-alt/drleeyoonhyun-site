@@ -111,7 +111,11 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;font-size:13.5px;col
 .channels a:hover{text-decoration:underline}
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
 .hero .pledge strong{display:block;margin-top:4px}
-.hero-figure{color:var(--soft)}
+.hero-figure{color:var(--ink)}
+.hero-figure .author{max-width:520px;margin-left:auto}
+.hero-figure .who{font-size:clamp(22px,2.6vw,28px);margin:0 0 16px;line-height:1.4}
+.hero-figure .timeline{font-size:16px}
+.hero-figure .edu{margin-top:6px}
 .hero-art{display:block;width:100%;max-width:520px;height:auto;margin-left:auto}
 .hero-art text{font-family:var(--sans)}
 .channels .flag{width:21px;height:14px;flex:none;border-radius:2px;margin-left:2px}
@@ -119,7 +123,7 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;font-size:13.5px;col
 .langs a{text-decoration:none;color:var(--soft)}
 .langs a[aria-current]{color:var(--ink);font-weight:600}
 .masthead{flex-wrap:wrap}
-@media (max-width:760px){.hero{grid-template-columns:1fr;gap:24px}.hero-art{margin:0 auto;max-width:420px}.langs{justify-content:flex-start}}
+@media (max-width:760px){.hero{grid-template-columns:1fr;gap:24px}.hero-figure .author{margin:0;max-width:none}.langs{justify-content:flex-start}}
 .langs{align-items:center}.langs .globe{width:16px;height:16px;color:var(--soft);margin-right:-4px}
 </style>
 <!-- PERSON:START -->
@@ -207,7 +211,7 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;font-size:13.5px;col
 <div class="wrap">
   <header class="masthead">
     <a class="brand" href="/zh-tw/">LEE YOONHYUN</a>
-    <nav aria-label="주 메뉴"><a href="#columns">칼럼</a><a href="/about">저자</a></nav>
+    <nav aria-label="主選單"><a href="#columns">專欄</a><a href="/zh-tw/about">作者</a></nav>
   <!-- LANGS:START -->
     <nav class="langs" aria-label="語言"><svg class="globe" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9s1.2-6.4 3.8-9z"/></svg><a href="/" hreflang="ko" lang="ko">한국어</a><a href="/en/" hreflang="en" lang="en">English</a><a href="/ja/" hreflang="ja" lang="ja">日本語</a><a href="/zh-tw/" hreflang="zh-Hant" lang="zh-Hant" aria-current="true">繁體中文</a><a href="/zh-cn/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="/th/" hreflang="th" lang="th">ไทย</a></nav>
 <!-- LANGS:END -->
@@ -219,39 +223,19 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;font-size:13.5px;col
       <p class="pledge">用論文而不是廣告，說明皮膚與醫美療程。 <strong>每篇專欄都附上參考文獻。</strong></p>
     </div>
     <div class="hero-figure">
-<!-- HERO:START -->
-<svg class="hero-art" viewBox="0 0 520 400" role="img" aria-label="表皮, 真皮, 皮下脂肪, SMAS筋膜, 肌肉">
-  <defs>
-    <clipPath id="skin"><rect x="0" y="40" width="360" height="350" rx="10"/></clipPath>
-    <linearGradient id="g532" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2FB36B" stop-opacity=".85"/><stop offset="1" stop-color="#2FB36B" stop-opacity="0"/></linearGradient>
-    <linearGradient id="g1064" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7B4FB8" stop-opacity=".7"/><stop offset="1" stop-color="#7B4FB8" stop-opacity="0"/></linearGradient>
-  </defs>
-  <g clip-path="url(#skin)">
-    <path d="M0 52 C70 40 140 60 200 48 S320 40 360 52 V84 H0Z" fill="#EBD2C3"/>
-    <rect x="0" y="84" width="360" height="104" fill="#DDB7A6"/>
-    <g fill="none" stroke="#B5473F" stroke-width="2.2" opacity=".75"><path d="M0 120 C60 108 110 134 170 118 S290 110 360 124"/><path d="M0 160 C80 150 150 172 230 156 S320 150 360 160" stroke-width="4"/></g>
-    <rect x="0" y="188" width="360" height="110" fill="#F0E2BE"/>
-    <g fill="#F7EDCF" stroke="#D9C38F" stroke-width="1">
-      <circle cx="30" cy="214" r="22"/><circle cx="82" cy="228" r="26"/><circle cx="138" cy="212" r="21"/><circle cx="190" cy="232" r="27"/><circle cx="246" cy="214" r="22"/><circle cx="300" cy="230" r="25"/><circle cx="350" cy="212" r="18"/>
-      <circle cx="52" cy="272" r="24"/><circle cx="112" cy="278" r="22"/><circle cx="168" cy="270" r="23"/><circle cx="224" cy="282" r="25"/><circle cx="282" cy="272" r="22"/><circle cx="336" cy="282" r="23"/>
-    </g>
-    <path d="M0 298 C90 290 170 306 250 296 S330 292 360 298 V322 H0Z" fill="#B98B7A"/>
-    <rect x="0" y="320" width="360" height="72" fill="#9A6760"/>
-    <g stroke="#B88078" stroke-width="1" opacity=".6"><path d="M0 338 H360M0 354 H360M0 370 H360"/></g>
-  </g>
-  <path d="M96 0 L118 0 L132 168 L82 168Z" fill="url(#g532)"/>
-  <path d="M232 0 L256 0 L284 330 L204 330Z" fill="url(#g1064)"/>
-  <text x="107" y="28" text-anchor="middle" font-size="13" font-weight="700" fill="#1E7A47">532nm</text>
-  <text x="244" y="28" text-anchor="middle" font-size="13" font-weight="700" fill="#5A3590">1064nm</text>
-  <g font-size="13" fill="currentColor">
-    <path d="M368 66 H384" stroke="currentColor" opacity=".4"/><text x="390" y="70">表皮</text>
-    <path d="M368 136 H384" stroke="currentColor" opacity=".4"/><text x="390" y="140">真皮</text>
-    <path d="M368 244 H384" stroke="currentColor" opacity=".4"/><text x="390" y="248">皮下脂肪</text>
-    <path d="M368 309 H384" stroke="currentColor" opacity=".4"/><text x="390" y="313">SMAS筋膜</text>
-    <path d="M368 356 H384" stroke="currentColor" opacity=".4"/><text x="390" y="360">肌肉</text>
-  </g>
-</svg>
-<!-- HERO:END -->
+      <div class="author">
+<!-- CAREER:START -->
+        <h2 class="who" id="author-title"><span class="nw">李允賢 醫師</span>｜<span class="nw">醫療總監</span>｜<span class="nw">外科專科醫師</span></h2>
+        <ul class="timeline">
+          <li class="now">現 HERNE診所 醫療總監</li>
+          <li>前 Vellicell Clinic 醫師</li>
+          <li>前 BLS Clinic 總院 醫師</li>
+          <li>前 青瓦台（韓國總統府）醫務室主任（總統隨行主治醫師）</li>
+          <li>前 盆唐首爾大學醫院 門診教授</li>
+        </ul>
+        <p class="edu">學歷・培訓：首爾大學醫學院 畢業、盆唐首爾大學醫院 外科住院醫師訓練 結業</p>
+<!-- CAREER:END -->
+      </div>
     </div>
   </section>
 
@@ -270,17 +254,6 @@ footer{border-top:1px solid var(--rule);padding:28px 0 40px;font-size:13.5px;col
 
     <aside id="author" aria-labelledby="author-title">
       <div class="author">
-<!-- CAREER:START -->
-        <h2 class="who" id="author-title"><span class="nw">李允賢 醫師</span>｜<span class="nw">醫療總監</span>｜<span class="nw">外科專科醫師</span></h2>
-        <ul class="timeline">
-          <li class="now">現 HERNE診所 醫療總監</li>
-          <li>前 Vellicell Clinic 醫師</li>
-          <li>前 BLS Clinic 總院 醫師</li>
-          <li>前 青瓦台（韓國總統府）醫務室主任（總統隨行主治醫師）</li>
-          <li>前 盆唐首爾大學醫院 門診教授</li>
-        </ul>
-        <p class="edu">學歷・培訓：首爾大學醫學院 畢業、盆唐首爾大學醫院 外科住院醫師訓練 結業</p>
-<!-- CAREER:END -->
 <!-- CHANNELS:START -->
         <h3 class="chan-title">其他頻道</h3>
         <ul class="channels">
