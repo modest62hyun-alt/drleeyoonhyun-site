@@ -212,12 +212,13 @@ def career_block(lang):
     who = sep.join(f'<span class="nw">{esc(p)}</span>' for p in parts)
     items = "\n".join(f'          <li{" class=\"now\"" if i == 0 else ""}>{esc(x)}</li>' for i, x in enumerate(m["full"]))
     j, colon = UI[lang]["edu_sep"]
-    edu = f'{m["education_title"]}{colon}{j.join(m["education_list"])}'
+    el = m["education_list"]; js = j.strip()
+    edu_v = "<br>".join(esc(x) + (js if i < len(el) - 1 else "") for i, x in enumerate(el))
     return f'''        <h2 class="who" id="author-title">{who}</h2>
         <ul class="timeline">
 {items}
         </ul>
-        <p class="edu">{esc(edu)}</p>'''
+        <p class="edu"><span class="edu-l">{esc(m["education_title"] + colon.strip())}</span> <span class="edu-v">{edu_v}</span></p>'''
 
 def signature(lang):
     return '        <p class="signature">' + "<br>".join(esc(x) for x in M[lang]["short"]) + "</p>"
