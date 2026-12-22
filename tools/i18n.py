@@ -476,7 +476,7 @@ def main():
             t = t.replace("</head>", "<!-- META:START -->\n<!-- META:END -->\n</head>", 1)
         t = put(t, "META", meta_block(lang))
         pre = "/" + LANGS[lang]["dir"] if lang != "ko" else ""
-        t = re.sub(r'href="(?:/[a-z-]+)?/?#author"', f'href="{pre}/about"', t)
+        t = re.sub(r'href="(?:(?:/[a-z-]+)?/?#author|/about)"', f'href="{pre}/about"', t)
         if path == "about":
             t = put(t, "CHANNELS", channels_block(lang))
         t = put(t, "HREFLANG", hreflang(path, langs))
