@@ -252,8 +252,14 @@ def font_link(lang):
 
 # ---------- 번역 검사 ----------
 NUM = re.compile(r"\d+(?:\.\d+)?")
+MONTHS = {m: i for names in (
+    "January February March April May June July August September October November December",
+    "มกราคม กุมภาพันธ์ มีนาคม เมษายน พฤษภาคม มิถุนายน กรกฎาคม สิงหาคม กันยายน ตุลาคม พฤศจิกายน ธันวาคม",
+) for i, m in enumerate(names.split(), 1)}
+MONTH = re.compile("|".join(MONTHS))   # 영어·태국어는 '6월'을 달 이름으로 쓰므로 숫자로 바꿔 비교
 def nums(s):
-    s = re.sub(r"1차", "", s)
+    s = re.sub(r"1차|3차(?= 병원)", "", s)
+    s = MONTH.sub(lambda m: f" {MONTHS[m.group(0)]} ", s)
     return collections.Counter(NUM.findall(s))
 
 def check(ko, tr, lang, problems):
