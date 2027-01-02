@@ -22,6 +22,7 @@
 ## 칼럼
 - https://drleeyoonhyun.com/#columns
 - 미간 톡신, 용량을 올리면 더 오래가나: 용량-반응 임상시험으로 읽는 지속 기간과 이상반응: https://drleeyoonhyun.com/columns/glabellar-toxin-dose-duration
+- 색소 레이저 전에 미백제를 바르면 색소침착이 줄어드나: 전처치·냉각·스테로이드·트라넥삼산 예방 시험 읽기: https://drleeyoonhyun.com/columns/laser-pih-prevention-timing-trials
 - 마리오네트 라인은 어느 층의 문제인가: 지방 구획·입꼬리 내림근·골 흡수로 나눠 본 필러 적응증과 주입 층: https://drleeyoonhyun.com/columns/marionette-lines-filler-layer-selection
 - 단극성 고주파를 반복하면 피부가 얇아지나: 콜라겐 변성·재형성 시간축으로 정하는 시술 간격과 에너지: https://drleeyoonhyun.com/columns/monopolar-rf-repeat-skin-thinning-interval
 - PN·PDLLA·PLLA는 어디에 얼마나 넣는가: 성분별 주입 층·농도·간격과 결절을 줄이는 설정: https://drleeyoonhyun.com/columns/pn-pdlla-plla-injection-depth-dilution
@@ -34,6 +35,7 @@
 ## Other languages
 - English: https://drleeyoonhyun.com/en/
   - Glabellar toxin: does a higher dose last longer? Duration and adverse events read through dose-response trials: https://drleeyoonhyun.com/en/columns/glabellar-toxin-dose-duration
+  - Does applying a lightening agent before pigment laser reduce hyperpigmentation? Reading prevention trials of pretreatment, cooling, steroids and tranexamic acid: https://drleeyoonhyun.com/en/columns/laser-pih-prevention-timing-trials
   - Which Layer Is Responsible for Marionette Lines? Filler Indications and Injection Planes by Fat Compartments, Depressor Anguli Oris, and Bone Resorption: https://drleeyoonhyun.com/en/columns/marionette-lines-filler-layer-selection
   - Does Repeated Monopolar RF Thin the Skin? Setting Treatment Interval and Energy on the Timeline of Collagen Denaturation and Remodeling: https://drleeyoonhyun.com/en/columns/monopolar-rf-repeat-skin-thinning-interval
   - PN, PDLLA and PLLA: Where and How Much? Injection Layer, Concentration and Interval by Ingredient, and Settings That Reduce Nodules: https://drleeyoonhyun.com/en/columns/pn-pdlla-plla-injection-depth-dilution
@@ -44,6 +46,7 @@
   - Should lifting and laser treatments be done in winter? Timing read through data on pigmentation, UV, and the skin barrier: https://drleeyoonhyun.com/en/columns/winter-laser-lifting-season-pigmentation
 - 日本語: https://drleeyoonhyun.com/ja/
   - 眉間トキシンは用量を上げると長持ちするか：用量反応臨床試験から読む持続期間と有害事象: https://drleeyoonhyun.com/ja/columns/glabellar-toxin-dose-duration
+  - 色素レーザーの前に美白剤を塗ると色素沈着は減るのか：前処置・冷却・ステロイド・トラネキサム酸の予防試験を読む: https://drleeyoonhyun.com/ja/columns/laser-pih-prevention-timing-trials
   - マリオネットラインはどの層の問題か：脂肪コンパートメント・口角下制筋・骨吸収で分けて考えるフィラーの適応と注入層: https://drleeyoonhyun.com/ja/columns/marionette-lines-filler-layer-selection
   - 単極型高周波を繰り返すと皮膚は薄くなるか：コラーゲン変性・リモデリングの時間軸で決める施術間隔とエネルギー: https://drleeyoonhyun.com/ja/columns/monopolar-rf-repeat-skin-thinning-interval
   - PN・PDLLA・PLLAはどこにどれだけ入れるか：成分別の注入層・濃度・間隔と結節を減らす設定: https://drleeyoonhyun.com/ja/columns/pn-pdlla-plla-injection-depth-dilution
@@ -54,6 +57,7 @@
   - リフティング・レーザーは冬に受けるべきか：色素沈着・紫外線・皮膚バリアのデータから読む施術時期: https://drleeyoonhyun.com/ja/columns/winter-laser-lifting-season-pigmentation
 - 繁體中文: https://drleeyoonhyun.com/zh-tw/
   - 眉間肉毒提高劑量會更持久嗎：從劑量反應臨床試驗看持續時間與不良反應: https://drleeyoonhyun.com/zh-tw/columns/glabellar-toxin-dose-duration
+  - 色素雷射前塗美白藥，能減少色素沉澱嗎：解讀前置處理、冷卻、類固醇與傳明酸的預防試驗: https://drleeyoonhyun.com/zh-tw/columns/laser-pih-prevention-timing-trials
   - 木偶紋是哪一層的問題：從脂肪隔室・降口角肌・骨吸收區分填充劑適應症與注射層次: https://drleeyoonhyun.com/zh-tw/columns/marionette-lines-filler-layer-selection
   - 反覆單極射頻會讓皮膚變薄嗎：依膠原蛋白變性・重塑的時間軸決定療程間隔與能量: https://drleeyoonhyun.com/zh-tw/columns/monopolar-rf-repeat-skin-thinning-interval
   - PN・PDLLA・PLLA該注入哪裡、注入多少：各成分的注入層次・濃度・間隔與減少結節的設定: https://drleeyoonhyun.com/zh-tw/columns/pn-pdlla-plla-injection-depth-dilution
@@ -64,6 +68,7 @@
   - 拉提與雷射該在冬天做嗎：從色素沉澱・紫外線・皮膚屏障資料看療程時機: https://drleeyoonhyun.com/zh-tw/columns/winter-laser-lifting-season-pigmentation
 - 简体中文: https://drleeyoonhyun.com/zh-cn/
   - 眉间肉毒提高剂量会更持久吗：从剂量反应临床试验看持续时间与不良反应: https://drleeyoonhyun.com/zh-cn/columns/glabellar-toxin-dose-duration
+  - 色素激光前涂美白药，能减少色素沉着吗：解读预处理、冷却、糖皮质激素与氨甲环酸的预防试验: https://drleeyoonhyun.com/zh-cn/columns/laser-pih-prevention-timing-trials
   - 木偶纹是哪一层的问题：从脂肪室・降口角肌・骨吸收区分填充剂适应症与注射层次: https://drleeyoonhyun.com/zh-cn/columns/marionette-lines-filler-layer-selection
   - 反复单极射频会让皮肤变薄吗：依胶原蛋白变性・重塑的时间轴决定疗程间隔与能量: https://drleeyoonhyun.com/zh-cn/columns/monopolar-rf-repeat-skin-thinning-interval
   - PN・PDLLA・PLLA该注射到哪里、注射多少：各成分的注射层次・浓度・间隔与减少结节的设置: https://drleeyoonhyun.com/zh-cn/columns/pn-pdlla-plla-injection-depth-dilution
@@ -74,6 +79,7 @@
   - 拉提与激光该在冬天做吗：从色素沉着・紫外线・皮肤屏障数据看疗程时机: https://drleeyoonhyun.com/zh-cn/columns/winter-laser-lifting-season-pigmentation
 - ไทย: https://drleeyoonhyun.com/th/
   - ท็อกซินหว่างคิ้ว เพิ่มขนาดแล้วอยู่ได้นานขึ้นหรือไม่: อ่านระยะเวลาออกฤทธิ์และอาการไม่พึงประสงค์จากการทดลองขนาดยากับการตอบสนอง: https://drleeyoonhyun.com/th/columns/glabellar-toxin-dose-duration
+  - ทายาลดเม็ดสีก่อนเลเซอร์เม็ดสีช่วยลดรอยดำได้หรือไม่: อ่านการทดลองป้องกันด้วยการเตรียมผิว การทำความเย็น สเตียรอยด์ และกรดทรานซามิก: https://drleeyoonhyun.com/th/columns/laser-pih-prevention-timing-trials
   - ร่องน้ำหมากเป็นปัญหาของชั้นใด: ข้อบ่งชี้และชั้นที่ฉีดฟิลเลอร์ เมื่อแยกดูตามช่องไขมัน กล้ามเนื้อ depressor anguli oris และการสลายของกระดูก: https://drleeyoonhyun.com/th/columns/marionette-lines-filler-layer-selection
   - ทำคลื่นวิทยุความถี่สูงแบบโมโนโพลาร์ซ้ำ ผิวจะบางลงหรือไม่: กำหนดระยะห่างและพลังงานตามลำดับเวลาของการเสื่อมสภาพและการสร้างคอลลาเจนใหม่: https://drleeyoonhyun.com/th/columns/monopolar-rf-repeat-skin-thinning-interval
   - PN · PDLLA · PLLA ควรฉีดที่ไหนและเท่าไร: ชั้นที่ฉีด ความเข้มข้น และระยะห่างตามชนิดสาร กับการตั้งค่าที่ช่วยลดก้อน (nodule): https://drleeyoonhyun.com/th/columns/pn-pdlla-plla-injection-depth-dilution
